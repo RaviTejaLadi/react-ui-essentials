@@ -60,7 +60,7 @@ const AccordionItem: React.FC<AccordionItemProps> = ({
           </span>
           <ChevronDown className="win-accordion-chevron h-4 w-4 shrink-0 text-win-text-secondary" aria-hidden="true" />
         </summary>
-        <div className={cn("border-t border-win-divider bg-win-layer-alt/50 text-sm text-win-text-secondary", pad)}>
+        <div className={cn("border-t border-win-divider bg-win-layer-alt text-sm text-win-text-secondary", pad)}>
           {children}
         </div>
       </details>
@@ -113,7 +113,7 @@ const AccordionBody: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
   const pad = size === "sm" ? "px-3.5 py-2.5" : size === "lg" ? "px-5 py-4" : "px-4 py-3";
   return (
     <div
-      className={cn("border-t border-win-divider bg-win-layer-alt/50 text-sm text-win-text-secondary", pad, className)}
+      className={cn("border-t border-win-divider bg-win-layer-alt text-sm text-win-text-secondary", pad, className)}
       {...rest}
     >
       {children}

@@ -46,12 +46,7 @@ const AlphaSlider = forwardRef<HTMLInputElement, AlphaSliderProps>(
       >
         <div
           aria-hidden="true"
-          style={{
-            backgroundImage:
-              'repeating-conic-gradient(#d1d5db 0% 25%, #ffffff 0% 50%)',
-            backgroundSize: '8px 8px',
-          }}
-          className="border-border/60 pointer-events-none relative h-3.5 w-full overflow-hidden rounded-full border shadow-inner"
+          className="win-checkerboard border-border/60 pointer-events-none relative h-3.5 w-full overflow-hidden rounded-full border shadow-inner"
         >
           <div
             style={{

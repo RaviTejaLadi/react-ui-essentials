@@ -249,7 +249,7 @@ const CompareSlider = forwardRef<HTMLDivElement, CompareSliderProps>(
           onKeyDown={handleKeyDown}
           className={cn(
             'absolute z-10 flex h-8 w-8 items-center justify-center rounded-full',
-            'border border-black/10 bg-white/92 text-[#1d1d1f] shadow-win-md backdrop-blur-md',
+            'border border-border bg-card text-foreground shadow-win-md backdrop-blur-md',
             'transition-transform duration-150 ease-out motion-reduce:transition-none',
             'focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/55',
             !disabled && 'hover:scale-105 active:scale-95'

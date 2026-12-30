@@ -30,7 +30,7 @@ const CloseButton = forwardRef<HTMLButtonElement, CloseButtonProps>(
         variant === "default" &&
           "win-control-surface text-win-text hover:bg-win-control-hover active:bg-win-control-active",
         variant === "danger" &&
-          "text-win-text-secondary hover:bg-win-danger hover:text-white active:brightness-90",
+          "text-win-text-secondary hover:bg-[#c42b1c] hover:text-white active:brightness-90",
         className
       )}
       {...rest}

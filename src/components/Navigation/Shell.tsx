@@ -168,7 +168,7 @@ export const Sidebar: React.FC<SidebarProps> & {
 } = ({ collapsed = false, className, children, ...rest }) => (
   <aside
     className={cn(
-      "font-win flex h-full shrink-0 flex-col border-r border-win-stroke bg-win-layer-alt/60 transition-[width] duration-200 ease-win-decel",
+      "font-win flex h-full shrink-0 flex-col border-r border-win-stroke bg-win-layer-alt transition-[width] duration-200 ease-win-decel",
       collapsed ? "w-14" : "w-64",
       className
     )}

@@ -73,7 +73,7 @@ const ModalFooter: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
 }) => (
   <div
     className={cn(
-      "flex flex-wrap items-center justify-end gap-2 rounded-b-win-lg border-t border-win-divider bg-win-layer-alt/80 px-6 py-4",
+      "flex flex-wrap items-center justify-end gap-2 rounded-b-win-lg border-t border-win-divider bg-win-layer-alt px-6 py-4",
       className
     )}
     {...rest}

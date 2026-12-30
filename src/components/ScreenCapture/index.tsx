@@ -174,7 +174,7 @@ const ScreenCapture = forwardRef<HTMLDivElement, ScreenCaptureProps>(
             <button
               type="button"
               onClick={stopRecording}
-              className="bg-danger text-white inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm px-3 text-xs font-medium hover:opacity-90"
+              className="bg-danger text-danger-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm px-3 text-xs font-medium hover:opacity-90"
             >
               <Square className="size-3" aria-hidden="true" />
               Stop ({formatDuration(elapsed)})

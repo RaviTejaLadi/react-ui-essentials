@@ -25,6 +25,12 @@
   samp {
     font-family: var(--win-font-mono);
   }
+
+  select option,
+  select optgroup {
+    background-color: var(--win-bg-flyout);
+    color: var(--win-text-primary);
+  }
 }
 
 @layer components {
@@ -224,6 +230,10 @@ details.win-accordion-item[open] > summary .win-accordion-chevron {
 
 .win-ui-select { appearance: none; -webkit-appearance: none; -moz-appearance: none; background-image: none !important; }
 .win-ui-select::-ms-expand { display: none; }
+.win-checkerboard {
+  background-image: repeating-conic-gradient(var(--win-checker-a) 0% 25%, var(--win-checker-b) 0% 50%);
+  background-size: 8px 8px;
+}
 .win-ui-inline-input,
 .win-ui-inline-input:focus,
 .win-ui-inline-input:focus-visible {

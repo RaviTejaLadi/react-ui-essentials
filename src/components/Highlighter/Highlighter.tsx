@@ -1,5 +1,5 @@
 import React from "react";
-import { cn } from "../../utils/cn";
+import { cn, getReadableTextColor } from "../../utils/cn";
 
 export interface HighlighterProps extends React.HTMLAttributes<HTMLSpanElement> {
   children: string;
@@ -58,7 +58,7 @@ export const Highlighter: React.FC<HighlighterProps> = ({
                 ? variant === "underline"
                   ? { borderBottomColor: customColor }
                   : variant === "solid"
-                  ? { backgroundColor: customColor, color: "#fff" }
+                  ? { backgroundColor: customColor, color: getReadableTextColor(customColor) }
                   : { backgroundColor: `${customColor}24`, color: customColor }
                 : undefined
             }
@@ -103,7 +103,7 @@ export const TextHighlighterText: React.FC<TextHighlighterTextProps> = ({
     ? variant === "underline"
       ? { borderBottomColor: color, ...style }
       : variant === "solid"
-      ? { backgroundColor: color, color: "#fff", ...style }
+      ? { backgroundColor: color, color: getReadableTextColor(color), ...style }
       : { backgroundColor: `${color}24`, borderColor: `${color}48`, ...style }
     : { ...style };
 

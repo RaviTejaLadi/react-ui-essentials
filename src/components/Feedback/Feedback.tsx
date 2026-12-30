@@ -99,7 +99,7 @@ export const Progress: React.FC<ProgressProps> = ({
         aria-valuenow={indeterminate ? undefined : Math.round(value)}
         aria-valuemin={0}
         aria-valuemax={max}
-        className="relative h-1.5 w-full overflow-hidden rounded-full bg-win-stroke-strong/50"
+        className="relative h-1.5 w-full overflow-hidden rounded-full bg-win-stroke"
       >
         <div
           className={cn(
@@ -185,7 +185,7 @@ export const NonIdealState: React.FC<NonIdealStateProps> = ({
 }) => (
   <div
     className={cn(
-      "font-win flex flex-col items-center justify-center rounded-win-md border border-dashed border-win-stroke-strong bg-win-layer-alt/50 px-6 py-12 text-center",
+      "font-win flex flex-col items-center justify-center rounded-win-md border border-dashed border-win-stroke-strong bg-win-layer-alt px-6 py-12 text-center",
       className
     )}
     {...rest}

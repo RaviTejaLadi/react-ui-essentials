@@ -19,13 +19,19 @@
 
   /* Light Mode (Mica) */
   --win-bg-canvas: #f3f3f3;
+  --win-bg-canvas-rgb: 243 243 243;
   --win-bg-canvas-alt: #f8f9fb;
+  --win-bg-canvas-alt-rgb: 248 249 251;
   --win-bg-mica: linear-gradient(180deg, #eff4f9 0%, #f3f3f3 28%, #f3f3f3 100%);
   --win-bg-layer: rgba(255, 255, 255, 0.78);
   --win-bg-layer-alt: #f9f9f9;
   --win-bg-solid: #ffffff;
+  --win-bg-solid-rgb: 255 255 255;
   --win-bg-flyout: #fcfcfc;
+  --win-bg-flyout-rgb: 252 252 252;
   --win-bg-acrylic: rgba(252, 252, 252, 0.84);
+  --win-checker-a: #d1d5db;
+  --win-checker-b: #ffffff;
 
   --win-control-default: rgba(255, 255, 255, 0.78);
   --win-control-hover: rgba(249, 249, 249, 0.94);
@@ -51,6 +57,7 @@
   --win-text-disabled: rgba(0, 0, 0, 0.36);
 
   --win-accent: #005fb8;
+  --win-accent-rgb: 0 95 184;
   --win-accent-hover: #196dc0;
   --win-accent-active: #004c94;
   --win-accent-text: #ffffff;
@@ -58,27 +65,37 @@
   --win-accent-border: rgba(0, 95, 184, 0.28);
 
   --win-success: #0f7b0f;
+  --win-success-rgb: 15 123 15;
   --win-success-bg: #dff6dd;
+  --win-success-bg-rgb: 223 246 221;
   --win-success-border: rgba(15, 123, 15, 0.22);
   --win-success-text: #0f6b0f;
 
   --win-warning: #9d5d00;
+  --win-warning-rgb: 157 93 0;
   --win-warning-bg: #fff4ce;
+  --win-warning-bg-rgb: 255 244 206;
   --win-warning-border: rgba(157, 93, 0, 0.24);
   --win-warning-text: #854d00;
 
   --win-danger: #c42b1c;
+  --win-danger-rgb: 196 43 28;
   --win-danger-bg: #fde7e9;
+  --win-danger-bg-rgb: 253 231 233;
   --win-danger-border: rgba(196, 43, 28, 0.22);
   --win-danger-text: #a4261a;
 
   --win-info: #005fb8;
+  --win-info-rgb: 0 95 184;
   --win-info-bg: #ebf3fc;
+  --win-info-bg-rgb: 235 243 252;
   --win-info-border: rgba(0, 95, 184, 0.22);
   --win-info-text: #004d99;
 
   --win-help: #5c2d91;
+  --win-help-rgb: 92 45 145;
   --win-help-bg: #f3eef9;
+  --win-help-bg-rgb: 243 238 249;
   --win-help-border: rgba(92, 45, 145, 0.22);
   --win-help-text: #4c2378;
 
@@ -126,6 +143,7 @@
   --primary-soft-foreground: var(--win-info-text);
 
   --secondary: #605e5c;
+  --secondary-rgb: 96 94 92;
   --secondary-hover: #484644;
   --secondary-foreground: #ffffff;
   --secondary-soft: rgba(0, 0, 0, 0.05);
@@ -168,9 +186,11 @@
   --help-soft-foreground: var(--win-help-text);
 
   --light: #f3f3f3;
+  --light-rgb: 243 243 243;
   --light-hover: #e8e8e8;
   --light-foreground: #1a1a1a;
   --dark: #202020;
+  --dark-rgb: 32 32 32;
   --dark-hover: #2c2c2c;
   --dark-foreground: #f5f5f5;
 
@@ -181,13 +201,19 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]):not(.light) {
     --win-bg-canvas: #202020;
+    --win-bg-canvas-rgb: 32 32 32;
     --win-bg-canvas-alt: #1b1b1b;
+    --win-bg-canvas-alt-rgb: 27 27 27;
     --win-bg-mica: linear-gradient(180deg, #1b222c 0%, #202020 30%, #202020 100%);
     --win-bg-layer: rgba(255, 255, 255, 0.052);
     --win-bg-layer-alt: rgba(255, 255, 255, 0.032);
     --win-bg-solid: #2b2b2b;
+    --win-bg-solid-rgb: 43 43 43;
     --win-bg-flyout: #2c2c2c;
+    --win-bg-flyout-rgb: 44 44 44;
     --win-bg-acrylic: rgba(44, 44, 44, 0.84);
+    --win-checker-a: #3f3f46;
+    --win-checker-b: #242427;
     --win-control-default: rgba(255, 255, 255, 0.061);
     --win-control-hover: rgba(255, 255, 255, 0.088);
     --win-control-active: rgba(255, 255, 255, 0.035);
@@ -207,29 +233,40 @@
     --win-text-tertiary: rgba(255, 255, 255, 0.56);
     --win-text-disabled: rgba(255, 255, 255, 0.36);
     --win-accent: #60cdff;
+    --win-accent-rgb: 96 205 255;
     --win-accent-hover: #7ad7ff;
     --win-accent-active: #47c0f6;
     --win-accent-text: #000000;
     --win-accent-soft: rgba(96, 205, 255, 0.14);
     --win-accent-border: rgba(96, 205, 255, 0.34);
     --win-success: #6ccb5f;
+    --win-success-rgb: 108 203 95;
     --win-success-bg: #273623;
+    --win-success-bg-rgb: 39 54 35;
     --win-success-border: rgba(108, 203, 95, 0.25);
     --win-success-text: #8be07f;
     --win-warning: #fce100;
+    --win-warning-rgb: 252 225 0;
     --win-warning-bg: #3d3319;
+    --win-warning-bg-rgb: 61 51 25;
     --win-warning-border: rgba(252, 225, 0, 0.24);
     --win-warning-text: #ffe84d;
     --win-danger: #ff99a4;
+    --win-danger-rgb: 255 153 164;
     --win-danger-bg: #402426;
+    --win-danger-bg-rgb: 64 36 38;
     --win-danger-border: rgba(255, 153, 164, 0.26);
     --win-danger-text: #ffb1b9;
     --win-info: #60cdff;
+    --win-info-rgb: 96 205 255;
     --win-info-bg: #1e2f3d;
+    --win-info-bg-rgb: 30 47 61;
     --win-info-border: rgba(96, 205, 255, 0.26);
     --win-info-text: #85d9ff;
     --win-help: #c79cff;
+    --win-help-rgb: 199 156 255;
     --win-help-bg: #2e2240;
+    --win-help-bg-rgb: 46 34 64;
     --win-help-border: rgba(199, 156, 255, 0.28);
     --win-help-text: #d8baff;
     --win-focus-outer: #60cdff;
@@ -258,6 +295,7 @@
     --ring: 199 100% 69%;
     --icon-color: #a1a1a1;
     --secondary: #8a8886;
+    --secondary-rgb: 138 136 134;
     --secondary-hover: #a19f9d;
     --secondary-foreground: #000000;
     --secondary-soft: rgba(255, 255, 255, 0.08);
@@ -269,9 +307,11 @@
     --info-foreground: #000000;
     --help-foreground: #000000;
     --light: #2c2c2c;
+    --light-rgb: 44 44 44;
     --light-hover: #383838;
     --light-foreground: #f3f3f3;
     --dark: #141414;
+    --dark-rgb: 20 20 20;
     --dark-hover: #202020;
     --dark-foreground: #f3f3f3;
   }
@@ -282,13 +322,19 @@
 :root.dark {
   color-scheme: dark;
   --win-bg-canvas: #202020;
+  --win-bg-canvas-rgb: 32 32 32;
   --win-bg-canvas-alt: #1b1b1b;
+  --win-bg-canvas-alt-rgb: 27 27 27;
   --win-bg-mica: linear-gradient(180deg, #1b222c 0%, #202020 30%, #202020 100%);
   --win-bg-layer: rgba(255, 255, 255, 0.052);
   --win-bg-layer-alt: rgba(255, 255, 255, 0.032);
   --win-bg-solid: #2b2b2b;
+  --win-bg-solid-rgb: 43 43 43;
   --win-bg-flyout: #2c2c2c;
+  --win-bg-flyout-rgb: 44 44 44;
   --win-bg-acrylic: rgba(44, 44, 44, 0.84);
+  --win-checker-a: #3f3f46;
+  --win-checker-b: #242427;
   --win-control-default: rgba(255, 255, 255, 0.061);
   --win-control-hover: rgba(255, 255, 255, 0.088);
   --win-control-active: rgba(255, 255, 255, 0.035);
@@ -308,29 +354,40 @@
   --win-text-tertiary: rgba(255, 255, 255, 0.56);
   --win-text-disabled: rgba(255, 255, 255, 0.36);
   --win-accent: #60cdff;
+  --win-accent-rgb: 96 205 255;
   --win-accent-hover: #7ad7ff;
   --win-accent-active: #47c0f6;
   --win-accent-text: #000000;
   --win-accent-soft: rgba(96, 205, 255, 0.14);
   --win-accent-border: rgba(96, 205, 255, 0.34);
   --win-success: #6ccb5f;
+  --win-success-rgb: 108 203 95;
   --win-success-bg: #273623;
+  --win-success-bg-rgb: 39 54 35;
   --win-success-border: rgba(108, 203, 95, 0.25);
   --win-success-text: #8be07f;
   --win-warning: #fce100;
+  --win-warning-rgb: 252 225 0;
   --win-warning-bg: #3d3319;
+  --win-warning-bg-rgb: 61 51 25;
   --win-warning-border: rgba(252, 225, 0, 0.24);
   --win-warning-text: #ffe84d;
   --win-danger: #ff99a4;
+  --win-danger-rgb: 255 153 164;
   --win-danger-bg: #402426;
+  --win-danger-bg-rgb: 64 36 38;
   --win-danger-border: rgba(255, 153, 164, 0.26);
   --win-danger-text: #ffb1b9;
   --win-info: #60cdff;
+  --win-info-rgb: 96 205 255;
   --win-info-bg: #1e2f3d;
+  --win-info-bg-rgb: 30 47 61;
   --win-info-border: rgba(96, 205, 255, 0.26);
   --win-info-text: #85d9ff;
   --win-help: #c79cff;
+  --win-help-rgb: 199 156 255;
   --win-help-bg: #2e2240;
+  --win-help-bg-rgb: 46 34 64;
   --win-help-border: rgba(199, 156, 255, 0.28);
   --win-help-text: #d8baff;
   --win-focus-outer: #60cdff;
@@ -359,6 +416,7 @@
   --ring: 199 100% 69%;
   --icon-color: #a1a1a1;
   --secondary: #8a8886;
+  --secondary-rgb: 138 136 134;
   --secondary-hover: #a19f9d;
   --secondary-foreground: #000000;
   --secondary-soft: rgba(255, 255, 255, 0.08);
@@ -370,9 +428,11 @@
   --info-foreground: #000000;
   --help-foreground: #000000;
   --light: #2c2c2c;
+  --light-rgb: 44 44 44;
   --light-hover: #383838;
   --light-foreground: #f3f3f3;
   --dark: #141414;
+  --dark-rgb: 20 20 20;
   --dark-hover: #202020;
   --dark-foreground: #f3f3f3;
 }

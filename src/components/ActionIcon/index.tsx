@@ -16,16 +16,16 @@ const actionIconVariants = cva(
     variants: {
       variant: {
         primary:
-          'border border-black/10 bg-primary text-primary-foreground shadow-win-xs hover:bg-primary-hover',
+          'border border-black/10 dark:border-white/15 bg-primary text-primary-foreground shadow-win-xs hover:bg-primary-hover',
         secondary:
-          'border border-black/10 bg-secondary text-secondary-foreground shadow-win-xs hover:bg-secondary-hover',
+          'border border-black/10 dark:border-white/15 bg-secondary text-secondary-foreground shadow-win-xs hover:bg-secondary-hover',
         success:
-          'border border-black/10 bg-success text-success-foreground shadow-win-xs hover:bg-success-hover',
+          'border border-black/10 dark:border-white/15 bg-success text-success-foreground shadow-win-xs hover:bg-success-hover',
         danger:
-          'border border-black/10 bg-danger text-danger-foreground shadow-win-xs hover:bg-danger-hover',
+          'border border-black/10 dark:border-white/15 bg-danger text-danger-foreground shadow-win-xs hover:bg-danger-hover',
         warning:
-          'border border-black/10 bg-warning text-warning-foreground shadow-win-xs hover:bg-warning-hover',
-        info: 'border border-black/10 bg-info text-info-foreground shadow-win-xs hover:bg-info-hover',
+          'border border-black/10 dark:border-white/15 bg-warning text-warning-foreground shadow-win-xs hover:bg-warning-hover',
+        info: 'border border-black/10 dark:border-white/15 bg-info text-info-foreground shadow-win-xs hover:bg-info-hover',
         outline:
           'border border-input bg-card text-foreground shadow-win-xs hover:bg-muted/80',
         light:

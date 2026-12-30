@@ -60,7 +60,7 @@ const DrawerFooter: React.FC<React.HTMLAttributes<HTMLDivElement>> = ({
 }) => (
   <div
     className={cn(
-      "flex items-center justify-end gap-2 border-t border-win-divider bg-win-layer-alt/60 px-5 py-3",
+      "flex items-center justify-end gap-2 border-t border-win-divider bg-win-layer-alt px-5 py-3",
       className
     )}
     {...rest}

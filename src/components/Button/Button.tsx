@@ -16,11 +16,11 @@ export const buttonVariants = cva(
         accent:
           "bg-win-accent text-win-accent-text border border-transparent border-b-black/20 hover:bg-win-accent-hover active:bg-win-accent-active shadow-win-control",
         success:
-          "bg-win-success text-white dark:text-black border border-transparent border-b-black/20 hover:brightness-105 active:brightness-95 shadow-win-control",
+          "bg-win-success text-success-foreground border border-transparent border-b-black/20 hover:brightness-105 active:brightness-95 shadow-win-control",
         danger:
-          "bg-win-danger text-white dark:text-black border border-transparent border-b-black/20 hover:brightness-105 active:brightness-95 shadow-win-control",
+          "bg-win-danger text-danger-foreground border border-transparent border-b-black/20 hover:brightness-105 active:brightness-95 shadow-win-control",
         warning:
-          "bg-win-warning text-white dark:text-black border border-transparent border-b-black/20 hover:brightness-105 active:brightness-95 shadow-win-control",
+          "bg-win-warning text-warning-foreground border border-transparent border-b-black/20 hover:brightness-105 active:brightness-95 shadow-win-control",
         info:
           "bg-win-info-bg text-win-info-text border border-win-info-border hover:brightness-95 active:brightness-90",
         help:
