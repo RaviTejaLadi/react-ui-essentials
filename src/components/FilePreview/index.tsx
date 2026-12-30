@@ -8,7 +8,7 @@ import {
   FileText,
   FileVideo,
   File as FileIcon,
-} from 'lucide-react';
+} from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface FilePreviewProps extends HTMLAttributes<HTMLDivElement> {
@@ -66,7 +66,7 @@ const FilePreview = forwardRef<HTMLDivElement, FilePreviewProps>(
         ref={ref}
         className={cn(
           'win-ui',
-          'border-border/80 bg-card shadow-win-xs overflow-hidden rounded-[12px] border',
+          'border-border/80 bg-card shadow-win-xs overflow-hidden rounded-win-lg border',
           className
         )}
         {...rest}
@@ -112,14 +112,14 @@ const FilePreview = forwardRef<HTMLDivElement, FilePreviewProps>(
               <img
                 src={src}
                 alt={name}
-                className="max-h-72 w-full rounded-[8px] object-contain"
+                className="max-h-72 w-full rounded-win-md object-contain"
               />
             ) : kind === 'video' ? (
               <video
                 src={src}
                 controls
                 playsInline
-                className="max-h-72 w-full rounded-[8px]"
+                className="max-h-72 w-full rounded-win-md"
               />
             ) : kind === 'audio' ? (
               <audio src={src} controls className="w-full" />
@@ -127,7 +127,7 @@ const FilePreview = forwardRef<HTMLDivElement, FilePreviewProps>(
               <iframe
                 src={src}
                 title={name}
-                className="border-border/70 h-72 w-full rounded-[8px] border"
+                className="border-border/70 h-72 w-full rounded-win-md border"
               />
             ) : (
               <div className="text-muted-foreground flex flex-col items-center gap-1.5 py-6 text-center text-xs">

@@ -1,5 +1,5 @@
 import React, { useId, useRef, useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface TabProps {

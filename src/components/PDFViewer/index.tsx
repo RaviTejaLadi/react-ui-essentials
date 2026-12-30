@@ -1,5 +1,5 @@
 import { forwardRef, type HTMLAttributes } from 'react';
-import { Download, ExternalLink, FileText } from 'lucide-react';
+import { Download, ExternalLink, FileText } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface PDFViewerProps extends HTMLAttributes<HTMLDivElement> {
@@ -16,7 +16,7 @@ interface PDFViewerProps extends HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * Accessible native-browser PDFViewer with macOS toolbar, download/open actions,
+ * Accessible native-browser PDFViewer with Windows Fluent 2 toolbar, download/open actions,
  * and clean scrollable `<iframe>` fallback.
  */
 const PDFViewer = forwardRef<HTMLDivElement, PDFViewerProps>(
@@ -40,7 +40,7 @@ const PDFViewer = forwardRef<HTMLDivElement, PDFViewerProps>(
         ref={ref}
         className={cn(
           'win-ui',
-          'border-border/80 bg-card shadow-win-xs flex flex-col overflow-hidden rounded-[12px] border',
+          'border-border/80 bg-card shadow-win-xs flex flex-col overflow-hidden rounded-win-lg border',
           className
         )}
         {...rest}
@@ -61,7 +61,7 @@ const PDFViewer = forwardRef<HTMLDivElement, PDFViewerProps>(
                 href={src}
                 target="_blank"
                 rel="noreferrer"
-                className="border-border bg-card text-foreground hover:bg-muted inline-flex h-6 items-center gap-1 rounded-[6px] border px-2 text-[11px] font-medium"
+                className="border-border bg-card text-foreground hover:bg-muted inline-flex h-6 items-center gap-1 rounded-win-sm border px-2 text-[11px] font-medium"
               >
                 <ExternalLink className="size-3" aria-hidden="true" />
                 Open
@@ -69,7 +69,7 @@ const PDFViewer = forwardRef<HTMLDivElement, PDFViewerProps>(
               <a
                 href={src}
                 download
-                className="bg-primary text-primary-foreground inline-flex h-6 items-center gap-1 rounded-[6px] px-2 text-[11px] font-medium hover:opacity-90"
+                className="bg-primary text-primary-foreground inline-flex h-6 items-center gap-1 rounded-win-sm px-2 text-[11px] font-medium hover:opacity-90"
               >
                 <Download className="size-3" aria-hidden="true" />
                 Download

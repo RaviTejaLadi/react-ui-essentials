@@ -6,7 +6,7 @@ import {
   type InputHTMLAttributes,
   type ReactNode,
 } from 'react';
-import { Check } from 'lucide-react';
+import { Check } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 

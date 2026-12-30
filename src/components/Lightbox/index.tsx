@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { ChevronLeft, ChevronRight, X } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface LightboxItem {
@@ -122,13 +122,13 @@ const Lightbox = ({
               src={item.src}
               controls
               playsInline
-              className="max-h-[80vh] max-w-[90vw] rounded-[10px] shadow-2xl"
+              className="max-h-[80vh] max-w-[90vw] rounded-win-md shadow-2xl"
             />
           ) : (
             <img
               src={item.src}
               alt={item.alt}
-              className="max-h-[80vh] max-w-[90vw] rounded-[10px] object-contain shadow-2xl"
+              className="max-h-[80vh] max-w-[90vw] rounded-win-md object-contain shadow-2xl"
             />
           )}
         </div>

@@ -111,7 +111,7 @@ function prefersReducedMotion(): boolean {
 }
 
 /**
- * macOS documentation-style outline navigation with optional `IntersectionObserver`
+ * Windows Fluent 2 documentation-style outline navigation with optional `IntersectionObserver`
  * scroll-spy, active left indicator rail, nested indentation, and reduced-motion-safe smooth scrolling.
  *
  * @example

@@ -8,7 +8,7 @@ import {
   Shuffle,
   SkipBack,
   SkipForward,
-} from 'lucide-react';
+} from "@/internal/icons";
 import { cn } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 import { useStableId } from '@/hooks/useStableId';
@@ -104,7 +104,7 @@ function formatDuration(duration: string | number | undefined): string | null {
 }
 
 /**
- * Universal macOS media player that routes audio, video, and mixed playlists
+ * Universal Windows Fluent 2 media player that routes audio, video, and mixed playlists
  * through unified `AudioPlayer` and `VideoPlayer` controls with queue management,
  * previous/next navigation, shuffle, and repeat modes.
  */

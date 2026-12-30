@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { ChevronLeft, ChevronRight, RotateCw, ZoomIn, ZoomOut } from "lucide-react";
+import { ChevronLeft, ChevronRight, RotateCw, ZoomIn, ZoomOut } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface ImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {

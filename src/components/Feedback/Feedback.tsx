@@ -1,5 +1,5 @@
 import React, { createContext, useContext } from "react";
-import { Inbox } from "lucide-react";
+import { Inbox } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 const ringSizeMap = {

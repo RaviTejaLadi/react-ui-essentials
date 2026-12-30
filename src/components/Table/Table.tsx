@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Plus, Trash2 } from "lucide-react";
+import { Plus, Trash2 } from "@/internal/icons";
 import Button from "../Button/Button";
 import { cn } from "../../utils/cn";
 

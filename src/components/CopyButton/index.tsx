@@ -5,7 +5,7 @@ import {
   useState,
   type ReactNode,
 } from 'react';
-import { Check, Copy } from 'lucide-react';
+import { Check, Copy } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface CopyButtonRenderProps {
@@ -103,7 +103,7 @@ const CopyButton = ({
       onClick={copy}
       aria-label={copied ? copiedLabel : label}
       className={cn(
-        'border-input bg-card text-foreground shadow-win-xs inline-flex h-8 items-center gap-1.5 rounded-[7px] border px-3 text-[13px] font-medium transition-colors hover:bg-muted/80 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35 disabled:pointer-events-none disabled:opacity-45',
+        'border-input bg-card text-foreground shadow-win-xs inline-flex h-8 items-center gap-1.5 rounded-win-sm border px-3 text-[13px] font-medium transition-colors hover:bg-muted/80 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35 disabled:pointer-events-none disabled:opacity-45',
         copied &&
           'border-success/40 bg-success-soft text-success-soft-foreground',
         className

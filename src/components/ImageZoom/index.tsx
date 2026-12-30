@@ -5,7 +5,7 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { Maximize2, Minus, Plus, RotateCcw, ZoomIn } from 'lucide-react';
+import { Maximize2, Minus, Plus, RotateCcw, ZoomIn } from "@/internal/icons";
 import { cn, toSafeCssUrl } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 import { useStableId } from '@/hooks/useStableId';
@@ -48,7 +48,7 @@ interface ImageZoomProps extends Omit<
   lensZoom?: number;
   /** Diameter of the hover lens in pixels. @default 140 */
   lensSize?: number;
-  /** Shows the floating macOS zoom toolbar. @default true */
+  /** Shows the floating Windows Fluent 2 zoom toolbar. @default true */
   showControls?: boolean;
   /** Enables mouse-wheel zooming on the viewport. @default true */
   wheelZoom?: boolean;
@@ -64,7 +64,7 @@ const clamp = (value: number, min: number, max: number) =>
 const roundZoom = (value: number) => Math.round(value * 100) / 100;
 
 /**
- * Interactive macOS Preview-inspired image viewer supporting hover lens magnification,
+ * Interactive Windows Preview-inspired image viewer supporting hover lens magnification,
  * click-to-zoom, wheel zoom, drag panning when zoomed, and keyboard controls (`+`, `-`, `0`).
  *
  * @example

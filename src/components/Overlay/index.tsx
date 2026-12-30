@@ -12,7 +12,7 @@ interface OverlayProps extends React.HTMLAttributes<HTMLDivElement> {
    */
   opacity?: number;
   /**
-   * Backdrop blur amount. Pass `true` for a default macOS frosted blur (`6px`),
+   * Backdrop blur amount. Pass `true` for a default Windows Fluent 2 frosted blur (`6px`),
    * a number for pixels, or any CSS length string (e.g. `'12px'`).
    * @default false
    */
@@ -49,7 +49,7 @@ function resolveBlur(blur?: boolean | number | string): string | undefined {
 }
 
 /**
- * A translucent macOS scrim/backdrop layer for modals, drawers, and loading surfaces.
+ * A translucent Windows Fluent 2 scrim/backdrop layer for modals, drawers, and loading surfaces.
  *
  * @remarks
  * Keeps centered foreground `children` crisp by applying `color` and `opacity`

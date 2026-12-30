@@ -56,7 +56,7 @@ export const PopoverContent: React.FC<
       id={ctx.contentId}
       role="region"
       className={cn(
-        "win-acrylic animate-win-fade-in absolute z-50 min-w-[220px] rounded-win-md border border-win-stroke p-3.5 text-sm text-win-text shadow-win-flyout",
+        "win-acrylic animate-win-fade-in absolute z-50 min-w-[180px] max-w-[calc(100vw-2rem)] rounded-win-md border border-win-stroke p-3.5 text-sm text-win-text shadow-win-flyout",
         placementClasses[placement],
         (placement === "top" || placement === "bottom") && alignClasses[align],
         className

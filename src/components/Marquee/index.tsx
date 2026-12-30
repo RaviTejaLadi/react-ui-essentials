@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Pause, Play } from 'lucide-react';
+import { Pause, Play } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 
@@ -72,7 +72,7 @@ export interface MarqueeProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * Continuous macOS-style ticker using `.win-ui-marquee` and `.win-ui-marquee-track`.
+ * Continuous Windows Fluent 2-style ticker using `.win-ui-marquee` and `.win-ui-marquee-track`.
  * Includes a mandatory visible Pause/Play toggle button (WCAG 2.2.2) with clear label
  * switching and no conflicting `aria-pressed` attribute, and honors `prefers-reduced-motion`.
  *

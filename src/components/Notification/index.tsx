@@ -106,7 +106,7 @@ interface NotificationProps
   /** Optional alias for `variant` accent color. Takes precedence over `variant` when provided. */
   color?: NotificationColor;
   /**
-   * Displays an inline macOS activity loader in place of `icon`.
+   * Displays an inline Windows Fluent 2 activity loader in place of `icon`.
    * @default false
    */
   loading?: boolean;
@@ -134,13 +134,13 @@ interface NotificationProps
 }
 
 /**
- * Crisp macOS Notification Center-inspired banner/toast card with semantic accent stripe,
+ * Crisp Windows Notification Center-inspired banner/toast card with semantic accent stripe,
  * optional icon well or loading spinner, dismiss control, and accessible live-region roles.
  *
  * @example
  * ```tsx
  * import { Notification } from 'win-ui/notification';
- * import { CheckCircle2 } from 'lucide-react';
+ * import { CheckCircle2 } from "@/internal/icons";
  *
  * <Notification
  *   variant="success"

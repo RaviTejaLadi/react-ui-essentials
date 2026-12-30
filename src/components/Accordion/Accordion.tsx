@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useId } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 interface AccordionContextValue {

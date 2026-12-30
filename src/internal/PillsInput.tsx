@@ -30,11 +30,7 @@ const pillsInputVariants = cva(
   {
     variants: {
       variant: {
-        default: [
-          'border border-input bg-card shadow-win-xs',
-          'hover:border-muted-foreground/45',
-          'focus-within:border-primary focus-within:ring-ring/25',
-        ].join(' '),
+        default: 'win-input-surface',
         filled: [
           'border border-transparent bg-muted/75',
           'hover:bg-muted',
@@ -47,12 +43,12 @@ const pillsInputVariants = cva(
         ].join(' '),
       },
       size: {
-        sm: 'min-h-7 rounded-[7px] px-2 py-0.5 text-xs',
-        md: 'min-h-8 rounded-[7px] px-2.5 py-1 text-[13px]',
-        lg: 'min-h-9 rounded-[8px] px-3 py-1 text-sm',
+        sm: 'min-h-8 rounded-win-sm px-2.5 py-0.5 text-[13px]',
+        md: 'min-h-9 rounded-win-sm px-2.5 py-1 text-sm',
+        lg: 'min-h-10 rounded-win-sm px-3 py-1 text-sm',
       },
       invalid: {
-        true: 'border-danger focus-within:border-danger focus-within:ring-danger/25',
+        true: 'border-b-win-danger focus-within:border-b-win-danger',
         false: '',
       },
       disabled: {
@@ -116,14 +112,14 @@ interface PillsInputProps
 type PillsInputFieldProps = React.InputHTMLAttributes<HTMLInputElement>;
 
 /**
- * A macOS-styled bordered input frame that holds inline {@link Pill} tokens alongside a wrapping
+ * A Windows Fluent 2-styled bordered input frame that holds inline {@link Pill} tokens alongside a wrapping
  * {@link PillsInputField}. Clicking anywhere on the frame focuses the text field.
  *
  * @example
  * ```tsx
  * <PillsInput>
  *   <PillGroup>
- *     <Pill withRemoveButton onRemove={handleRemove}>macOS</Pill>
+ *     <Pill withRemoveButton onRemove={handleRemove}>Windows Fluent 2</Pill>
  *     <PillsInput.Field placeholder="Add label..." />
  *   </PillGroup>
  * </PillsInput>

@@ -32,7 +32,7 @@ interface AutocompleteProps extends Omit<
 
 /**
  * Accessible Autocomplete combobox input with live filtering, Arrow/Enter/Escape
- * keyboard navigation, and macOS glass suggestion list.
+ * keyboard navigation, and Windows Fluent 2 glass suggestion list.
  */
 const Autocomplete = forwardRef<HTMLInputElement, AutocompleteProps>(
   (
@@ -183,7 +183,7 @@ const Autocomplete = forwardRef<HTMLInputElement, AutocompleteProps>(
           <ul
             id={listId}
             role="listbox"
-            className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 max-h-56 w-full overflow-y-auto rounded-[10px] border p-1 backdrop-blur-xl"
+            className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 max-h-56 w-full overflow-y-auto rounded-win-md border p-1 backdrop-blur-xl"
           >
             {filtered.map((opt, idx) => (
               <li
@@ -197,7 +197,7 @@ const Autocomplete = forwardRef<HTMLInputElement, AutocompleteProps>(
                 }}
                 onMouseEnter={() => setActiveIndex(idx)}
                 className={cn(
-                  'cursor-pointer rounded-[6px] px-2.5 py-1.5 text-[13px] transition-colors',
+                  'cursor-pointer rounded-win-sm px-2.5 py-1.5 text-[13px] transition-colors',
                   idx === activeIndex
                     ? 'bg-primary text-primary-foreground'
                     : 'text-popover-foreground hover:bg-muted'

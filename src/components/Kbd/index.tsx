@@ -4,7 +4,7 @@ import { cn } from '@/utils';
 
 const kbdVariants = cva(
   [
-    'inline-flex shrink-0 items-center justify-center rounded-[5px] border border-border/90 font-sans font-medium leading-none select-none align-middle',
+    'inline-flex shrink-0 items-center justify-center rounded-win-sm border border-border/90 font-sans font-medium leading-none select-none align-middle',
     'bg-gradient-to-b from-card to-muted/75 text-foreground',
     'shadow-[0_1px_0_1px_rgba(0,0,0,0.06),inset_0_1px_0_rgba(255,255,255,0.65)]',
     'dark:from-muted dark:to-muted/65 dark:shadow-[0_1px_0_1px_rgba(0,0,0,0.45),inset_0_1px_0_rgba(255,255,255,0.08)]',
@@ -42,7 +42,7 @@ interface KbdProps
 }
 
 /**
- * Displays a keyboard key or shortcut combination in crisp macOS keycap styling.
+ * Displays a keyboard key or shortcut combination in crisp Windows Fluent 2 keycap styling.
  *
  * @example
  * ```tsx

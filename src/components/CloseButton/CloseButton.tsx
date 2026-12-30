@@ -1,5 +1,5 @@
 import React, { forwardRef } from "react";
-import { X } from "lucide-react";
+import { X } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface CloseButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {

@@ -4,7 +4,7 @@ import {
   type InputHTMLAttributes,
   type ReactNode,
 } from 'react';
-import { ChevronDown, ChevronUp } from 'lucide-react';
+import { ChevronDown, ChevronUp } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Label } from '@/components/Label';
@@ -69,7 +69,7 @@ function clampAndRound(
 }
 
 /**
- * Accessible macOS numeric input with stepper controls, ArrowUp/ArrowDown keyboard stepping,
+ * Accessible Windows Fluent 2 numeric input with stepper controls, ArrowUp/ArrowDown keyboard stepping,
  * min/max clamping, decimal precision, and prefix/suffix adornments.
  */
 const NumberInput = forwardRef<HTMLInputElement, NumberInputProps>(
@@ -278,7 +278,7 @@ const NumberInput = forwardRef<HTMLInputElement, NumberInputProps>(
             </span>
           ) : null}
           {!hideControls ? (
-            <div className="border-border/75 absolute inset-y-[1px] right-[1px] flex w-6 flex-col overflow-hidden rounded-r-[6px] border-l">
+            <div className="border-border/75 absolute inset-y-[1px] right-[1px] flex w-6 flex-col overflow-hidden rounded-r-win-sm border-l">
               <button
                 type="button"
                 tabIndex={-1}

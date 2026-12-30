@@ -1,5 +1,5 @@
 import React, { forwardRef } from 'react';
-import { Check } from 'lucide-react';
+import { Check } from "@/internal/icons";
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn, getReadableTextColor } from '@/utils';
 
@@ -19,9 +19,9 @@ const colorSwatchVariants = cva(
       },
       radius: {
         none: 'rounded-none',
-        sm: 'rounded-[4px]',
-        md: 'rounded-[7px]',
-        lg: 'rounded-[10px]',
+        sm: 'rounded-win-sm',
+        md: 'rounded-win-sm',
+        lg: 'rounded-win-md',
         full: 'rounded-full',
       },
       withShadow: {
@@ -64,7 +64,7 @@ type ColorSwatchOwnProps = {
    */
   radius?: ColorSwatchRadius;
   /**
-   * Adds subtle macOS inset hairline border and drop shadow.
+   * Adds subtle Windows Fluent 2 inset hairline border and drop shadow.
    * @default true
    */
   withShadow?: boolean;

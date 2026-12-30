@@ -74,7 +74,7 @@ function clampPercent(value: number): number {
 
 /**
  * Crisp SVG multi-section circular progress ring starting at 12 o'clock,
- * supporting centered labels, rounded caps, tooltips, and semantic macOS color tokens.
+ * supporting centered labels, rounded caps, tooltips, and semantic Windows Fluent 2 color tokens.
  *
  * @example
  * ```tsx

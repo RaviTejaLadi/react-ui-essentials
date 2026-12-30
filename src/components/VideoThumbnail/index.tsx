@@ -6,7 +6,7 @@ import {
   type HTMLAttributes,
   type ReactNode,
 } from 'react';
-import { Film, Play } from 'lucide-react';
+import { Film, Play } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 
@@ -35,7 +35,7 @@ interface VideoThumbnailProps extends Omit<
   frameTime?: number;
   /** Optional top-left status badge (e.g. `HD`, `LIVE`). */
   badge?: ReactNode;
-  /** Displays the centered macOS glass play button overlay. @default true */
+  /** Displays the centered Windows Fluent 2 glass play button overlay. @default true */
   showPlayButton?: boolean;
   /** Convenience callback triggered on click alongside `onClick`. */
   onPlay?: () => void;
@@ -182,7 +182,7 @@ const VideoThumbnailSubtitle = ({
 VideoThumbnailSubtitle.displayName = 'VideoThumbnailSubtitle';
 
 /**
- * Aspect-ratio macOS video preview card supporting both shorthand props and
+ * Aspect-ratio Windows Fluent 2 video preview card supporting both shorthand props and
  * shadcn-style compound composition (`VideoThumbnail.Media`, `.PlayButton`,
  * `.Badge`, `.Duration`, `.Content`, `.Title`, `.Subtitle`).
  */

@@ -1,5 +1,5 @@
 import { forwardRef, useState, type ReactNode } from 'react';
-import { ChevronDown, Phone } from 'lucide-react';
+import { ChevronDown, Phone } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Label } from '@/components/Label';
@@ -111,8 +111,8 @@ const PhoneInput = forwardRef<HTMLInputElement, PhoneInputProps>(
             {description}
           </p>
         ) : null}
-        <div className="flex w-full min-w-0 items-stretch gap-2">
-          <div className="relative shrink-0">
+        <div className="flex w-full min-w-0 flex-wrap items-center gap-2 sm:flex-nowrap">
+          <div className="relative flex shrink-0 items-center">
             <select
               aria-label="Country dial code"
               disabled={disabled}
@@ -123,14 +123,16 @@ const PhoneInput = forwardRef<HTMLInputElement, PhoneInputProps>(
                 onChange?.(currentVal, nextDial);
               }}
               className={cn(
-                'win-ui-select border-input bg-card text-foreground shadow-win-xs cursor-pointer rounded-[7px] border pr-6 pl-2.5 font-mono text-xs font-medium tabular-nums transition-[border-color,box-shadow] focus-visible:border-primary focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/25 disabled:cursor-not-allowed disabled:opacity-45',
-                size === 'sm'
-                  ? 'h-7'
-                  : size === 'lg'
-                    ? 'h-9'
-                    : size === 'xl'
-                      ? 'h-10'
-                      : 'h-8'
+                'win-ui-select win-input-surface block appearance-none text-foreground cursor-pointer rounded-win-sm pr-7 pl-2.5 font-mono font-medium leading-none tabular-nums disabled:cursor-not-allowed disabled:opacity-45',
+                size === 'xs'
+                  ? 'h-7 text-xs'
+                  : size === 'sm'
+                    ? 'h-8 text-[13px]'
+                    : size === 'lg'
+                      ? 'h-10 text-sm'
+                      : size === 'xl'
+                        ? 'h-11 text-base'
+                        : 'h-9 text-sm'
               )}
             >
               {countries.map((c) => (
@@ -141,7 +143,7 @@ const PhoneInput = forwardRef<HTMLInputElement, PhoneInputProps>(
             </select>
             <span
               aria-hidden="true"
-              className="text-muted-foreground pointer-events-none absolute inset-y-0 right-1.5 flex items-center"
+              className="text-muted-foreground pointer-events-none absolute inset-y-0 right-2 flex items-center"
             >
               <ChevronDown className="size-3.5" />
             </span>
@@ -164,6 +166,7 @@ const PhoneInput = forwardRef<HTMLInputElement, PhoneInputProps>(
               onChange?.(next, currentDial);
             }}
             aria-describedby={describedBy}
+            className="min-w-0 flex-1"
             {...rest}
           />
         </div>

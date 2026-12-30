@@ -260,7 +260,7 @@ const Mentions = forwardRef<HTMLTextAreaElement, MentionsProps>(
             }
           }}
           className={cn(
-            'border-input bg-card text-foreground placeholder:text-muted-foreground shadow-win-xs w-full resize-y rounded-[8px] border px-3 py-2 text-[13px] leading-relaxed transition-[border-color,box-shadow] focus-visible:outline-none focus-visible:ring-[3px] disabled:opacity-45',
+            'border-input bg-card text-foreground placeholder:text-muted-foreground shadow-win-xs w-full resize-y rounded-win-md border px-3 py-2 text-[13px] leading-relaxed transition-[border-color,box-shadow] focus-visible:outline-none focus-visible:ring-[3px] disabled:opacity-45',
             error
               ? 'border-danger focus-visible:border-danger focus-visible:ring-danger/25'
               : 'focus-visible:border-primary focus-visible:ring-ring/25',
@@ -272,7 +272,7 @@ const Mentions = forwardRef<HTMLTextAreaElement, MentionsProps>(
           <ul
             id={listId}
             role="listbox"
-            className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 max-h-48 w-56 overflow-y-auto rounded-[10px] border p-1 backdrop-blur-xl"
+            className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 max-h-48 w-56 overflow-y-auto rounded-win-md border p-1 backdrop-blur-xl"
           >
             {filtered.map((item, idx) => (
               <li
@@ -286,7 +286,7 @@ const Mentions = forwardRef<HTMLTextAreaElement, MentionsProps>(
                 }}
                 onMouseEnter={() => setActiveIdx(idx)}
                 className={cn(
-                  'cursor-pointer rounded-[6px] px-2.5 py-1.5 text-[13px] transition-colors',
+                  'cursor-pointer rounded-win-sm px-2.5 py-1.5 text-[13px] transition-colors',
                   idx === safeActiveIdx
                     ? 'bg-primary text-primary-foreground'
                     : 'hover:bg-muted'

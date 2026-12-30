@@ -34,7 +34,7 @@ interface DivProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * Lightweight rounded surface `<div>` with optional macOS hairline border presets.
+ * Lightweight rounded surface `<div>` with optional Windows Fluent 2 hairline border presets.
  *
  * @example
  * ```tsx

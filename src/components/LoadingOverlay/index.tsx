@@ -8,7 +8,7 @@ import { Spinner } from '../Spinner';
 interface LoadingOverlayProps extends React.HTMLAttributes<HTMLDivElement> {
   /** Controls visibility of the loading overlay. */
   visible: boolean;
-  /** Custom loader node rendered in the center; defaults to macOS {@link Spinner}. */
+  /** Custom loader node rendered in the center; defaults to Windows Fluent 2 {@link Spinner}. */
   loader?: React.ReactNode;
   /**
    * Opacity of the frosted scrim background (`0` to `1`).

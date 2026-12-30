@@ -1,5 +1,5 @@
 import React from "react";
-import { ChevronRight } from "lucide-react";
+import { ChevronRight } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface BreadcrumbItemProps extends React.LiHTMLAttributes<HTMLLIElement> {

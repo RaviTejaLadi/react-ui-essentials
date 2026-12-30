@@ -4,7 +4,7 @@ import {
   type ReactNode,
   type TextareaHTMLAttributes,
 } from 'react';
-import { Braces, CheckCircle2, AlertCircle } from 'lucide-react';
+import { Braces, CheckCircle2, AlertCircle } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Label } from '@/components/Label';
@@ -123,7 +123,7 @@ const JsonInput = forwardRef<HTMLTextAreaElement, JsonInputProps>(
                 disabled || Boolean(parseError) || current.trim() === ''
               }
               onClick={formatJson}
-              className="border-border bg-card text-foreground hover:bg-muted inline-flex h-6 cursor-pointer items-center gap-1 rounded-[6px] border px-2 text-[11px] font-medium transition-colors disabled:pointer-events-none disabled:opacity-40"
+              className="border-border bg-card text-foreground hover:bg-muted inline-flex h-6 cursor-pointer items-center gap-1 rounded-win-sm border px-2 text-[11px] font-medium transition-colors disabled:pointer-events-none disabled:opacity-40"
             >
               <Braces className="size-3" aria-hidden="true" />
               Format
@@ -158,7 +158,7 @@ const JsonInput = forwardRef<HTMLTextAreaElement, JsonInputProps>(
             onBlur?.(event);
           }}
           className={cn(
-            'border-input bg-card text-foreground placeholder:text-muted-foreground shadow-win-xs w-full resize-y rounded-[8px] border p-3 font-mono text-[12.5px] leading-relaxed transition-[border-color,box-shadow] focus-visible:outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-45',
+            'border-input bg-card text-foreground placeholder:text-muted-foreground shadow-win-xs w-full resize-y rounded-win-md border p-3 font-mono text-[12.5px] leading-relaxed transition-[border-color,box-shadow] focus-visible:outline-none focus-visible:ring-[3px] disabled:cursor-not-allowed disabled:opacity-45',
             displayedError
               ? 'border-danger focus-visible:border-danger focus-visible:ring-danger/25'
               : 'focus-visible:border-primary focus-visible:ring-ring/25',

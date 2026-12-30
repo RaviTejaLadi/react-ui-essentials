@@ -7,7 +7,7 @@ import { cn } from '@/utils';
  */
 const toggleVariants = cva(
   [
-    'inline-flex max-w-full shrink-0 items-center justify-center gap-1.5 rounded-[7px] text-[13px] font-medium tracking-[-0.01em] select-none',
+    'inline-flex max-w-full shrink-0 items-center justify-center gap-1.5 rounded-win-sm text-[13px] font-medium tracking-[-0.01em] select-none',
     'transition-[background-color,color,border-color,box-shadow,transform] duration-150 ease-out',
     'active:scale-[0.98] motion-reduce:transition-none motion-reduce:active:scale-100',
     'focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35',
@@ -69,7 +69,7 @@ export interface ToggleProps
 }
 
 /**
- * A pressable macOS-style toggle button exposing `aria-pressed` and `data-state="on" | "off"`.
+ * A pressable Windows Fluent 2-style toggle button exposing `aria-pressed` and `data-state="on" | "off"`.
  * Supports both controlled (`pressed` + `onPressedChange`) and uncontrolled (`defaultPressed`) usage.
  *
  * @example
@@ -172,7 +172,7 @@ export interface ToggleGroupProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * Groups `ToggleGroupItem` buttons inside a responsive, wrapping macOS segmented track.
+ * Groups `ToggleGroupItem` buttons inside a responsive, wrapping Windows Fluent 2 segmented track.
  *
  * @example
  * ```tsx
@@ -230,7 +230,7 @@ export const ToggleGroup = React.forwardRef<HTMLDivElement, ToggleGroupProps>(
         <div
           ref={ref}
           className={cn(
-            'inline-flex max-w-full flex-wrap items-center justify-center gap-0.5 rounded-[9px] border border-border/70 bg-muted/75 p-0.5',
+            'inline-flex max-w-full flex-wrap items-center justify-center gap-0.5 rounded-win-md border border-border/70 bg-muted/75 p-0.5',
             className
           )}
           role="group"

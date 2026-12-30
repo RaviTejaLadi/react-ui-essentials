@@ -47,7 +47,7 @@ interface SliderProps extends Omit<
 }
 
 /**
- * Brand-consistent macOS range slider backed by native `<input type="range">` with separate
+ * Brand-consistent Windows Fluent 2 range slider backed by native `<input type="range">` with separate
  * WebKit & Firefox track styling, live progress sync, keyboard accessibility, and optional value readout.
  *
  * @example

@@ -8,7 +8,7 @@ import {
   type ReactNode,
   type Ref,
 } from 'react';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight } from "@/internal/icons";
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
@@ -22,7 +22,7 @@ type NavLinkColor =
  */
 const navLinkVariants = cva(
   [
-    'group flex w-full min-w-0 items-center gap-2.5 rounded-[7px] px-2.5 py-1.5 text-left text-[13px] font-medium tracking-[-0.01em] select-none',
+    'group flex w-full min-w-0 items-center gap-2.5 rounded-win-sm px-2.5 py-1.5 text-left text-[13px] font-medium tracking-[-0.01em] select-none',
     'transition-[background-color,color,box-shadow] duration-150 ease-out motion-reduce:transition-none',
     'focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35',
   ].join(' '),
@@ -175,7 +175,7 @@ const navLinkVariants = cva(
 );
 
 /**
- * Props for the {@link NavLink} macOS sidebar navigation item.
+ * Props for the {@link NavLink} Windows Fluent 2 sidebar navigation item.
  */
 interface NavLinkProps
   extends
@@ -261,7 +261,7 @@ function getSafeRel(
 }
 
 /**
- * macOS Sequoia-style sidebar navigation item supporting leading/trailing sections,
+ * Windows 11-style sidebar navigation item supporting leading/trailing sections,
  * active `aria-current="page"` state, and smooth expandable nested disclosure sections.
  *
  * When both `href` and nested `children` are supplied, the disclosure chevron renders as a
@@ -270,7 +270,7 @@ function getSafeRel(
  * @example
  * ```tsx
  * import { NavLink } from 'win-ui/nav-link';
- * import { Folder } from 'lucide-react';
+ * import { Folder } from "@/internal/icons";
  *
  * <NavLink label="Library" leftSection={<Folder className="size-4" />} defaultOpened>
  *   <NavLink label="Documents" href="/docs" active />
@@ -388,7 +388,7 @@ const NavLink = forwardRef<HTMLElement, NavLinkProps>(
       triggerElement = (
         <div
           className={cn(
-            'flex w-full min-w-0 items-center gap-0.5 rounded-[7px]',
+            'flex w-full min-w-0 items-center gap-0.5 rounded-win-sm',
             navLinkVariants({ variant, color, active, disabled }),
             'p-0',
             className
@@ -414,7 +414,7 @@ const NavLink = forwardRef<HTMLElement, NavLinkProps>(
                   }
                 : undefined
             }
-            className="flex min-w-0 flex-1 items-center gap-2.5 rounded-[7px] py-1.5 pl-2.5 pr-1 text-inherit no-underline focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35"
+            className="flex min-w-0 flex-1 items-center gap-2.5 rounded-win-sm py-1.5 pl-2.5 pr-1 text-inherit no-underline focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35"
             {...rest}
           >
             {content}
@@ -429,7 +429,7 @@ const NavLink = forwardRef<HTMLElement, NavLinkProps>(
               event.stopPropagation();
               toggleOpened();
             }}
-            className="mr-1 inline-flex size-6 shrink-0 items-center justify-center rounded-[5px] text-current hover:bg-black/5 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35 dark:hover:bg-white/10"
+            className="mr-1 inline-flex size-6 shrink-0 items-center justify-center rounded-win-sm text-current hover:bg-black/5 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35 dark:hover:bg-white/10"
           >
             {chevronIcon}
           </button>

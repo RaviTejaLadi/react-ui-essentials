@@ -242,7 +242,7 @@ const RadioGroupItem = forwardRef<HTMLInputElement, RadioGroupItemProps>(
         <label
           htmlFor={inputId}
           className={cn(
-            'flex min-w-0 items-start gap-3 rounded-[10px] border p-3.5 text-left transition-[border-color,background-color,box-shadow] duration-150 select-none',
+            'flex min-w-0 items-start gap-3 rounded-win-md border p-3.5 text-left transition-[border-color,background-color,box-shadow] duration-150 select-none',
             isChecked
               ? 'border-primary/60 bg-primary-soft/60 shadow-win-xs'
               : 'border-border bg-card hover:border-muted-foreground/40 hover:bg-muted/35',

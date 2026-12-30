@@ -1,5 +1,5 @@
 import { forwardRef, type ButtonHTMLAttributes, type ReactNode } from 'react';
-import { Loader2 } from 'lucide-react';
+import { Loader2 } from "@/internal/icons";
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/utils';
 
@@ -42,7 +42,7 @@ const actionIconVariants = cva(
       },
       rounded: {
         true: 'rounded-full',
-        false: 'rounded-[7px]',
+        false: 'rounded-win-sm',
       },
     },
     defaultVariants: {

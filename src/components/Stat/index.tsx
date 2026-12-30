@@ -1,5 +1,5 @@
 import { forwardRef, type HTMLAttributes } from 'react';
-import { ArrowDownRight, ArrowUpRight, Minus } from 'lucide-react';
+import { ArrowDownRight, ArrowUpRight, Minus } from "@/internal/icons";
 import { cn } from '@/utils';
 
 const Stat = forwardRef<HTMLDivElement, HTMLAttributes<HTMLDivElement>>(
@@ -8,7 +8,7 @@ const Stat = forwardRef<HTMLDivElement, HTMLAttributes<HTMLDivElement>>(
       ref={ref}
       className={cn(
         'win-ui',
-        'border-border/85 bg-card shadow-win-xs flex min-w-0 flex-col gap-1.5 rounded-[12px] border p-4',
+        'border-border/85 bg-card shadow-win-xs flex min-w-0 flex-col gap-1.5 rounded-win-lg border p-4',
         className
       )}
       {...rest}

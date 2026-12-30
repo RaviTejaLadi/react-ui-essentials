@@ -222,7 +222,8 @@ details.win-accordion-item[open] > summary .win-accordion-chevron {
 .win-ui-slider[data-bare-track='true']::-moz-range-progress { background: transparent !important; }
 .win-ui-slider:disabled { opacity: 0.45; cursor: not-allowed; }
 
-.win-ui-select { appearance: none; -webkit-appearance: none; background-image: none; }
+.win-ui-select { appearance: none; -webkit-appearance: none; -moz-appearance: none; background-image: none !important; }
+.win-ui-select::-ms-expand { display: none; }
 .win-ui-inline-input,
 .win-ui-inline-input:focus,
 .win-ui-inline-input:focus-visible {

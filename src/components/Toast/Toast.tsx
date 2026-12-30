@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { AlertCircle, AlertTriangle, CheckCircle2, Info } from "lucide-react";
+import { AlertCircle, AlertTriangle, CheckCircle2, Info } from "@/internal/icons";
 import CloseButton from "../CloseButton/CloseButton";
 import { cn } from "../../utils/cn";
 

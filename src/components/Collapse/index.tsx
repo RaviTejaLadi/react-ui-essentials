@@ -36,7 +36,7 @@ function prefersReducedMotion(): boolean {
 }
 
 /**
- * Smooth macOS-style disclosure container powered by CSS `grid-template-rows`
+ * Smooth Windows Fluent 2-style disclosure container powered by CSS `grid-template-rows`
  * (`.win-ui-collapse` / `.win-ui-collapse-inner`). Respects `prefers-reduced-motion`
  * and marks collapsed content `inert` and `aria-hidden` so focus never enters hidden nodes.
  *

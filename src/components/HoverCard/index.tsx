@@ -93,7 +93,7 @@ const HoverCardDropdown = ({
   return (
     <div
       className={cn(
-        'win-popover-enter border-border/80 bg-popover/95 text-popover-foreground shadow-win-popover absolute left-0 top-[calc(100%+8px)] z-50 w-72 max-w-[calc(100vw-2rem)] rounded-[12px] border p-4 backdrop-blur-xl',
+        'win-popover-enter border-border/80 bg-popover/95 text-popover-foreground shadow-win-popover absolute left-0 top-[calc(100%+8px)] z-50 w-72 max-w-[calc(100vw-2rem)] rounded-win-lg border p-4 backdrop-blur-xl',
         className
       )}
       {...rest}

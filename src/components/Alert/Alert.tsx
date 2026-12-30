@@ -1,6 +1,6 @@
 import React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { AlertCircle, AlertTriangle, CheckCircle2, HelpCircle, Info } from "lucide-react";
+import { AlertCircle, AlertTriangle, CheckCircle2, HelpCircle, Info } from "@/internal/icons";
 import CloseButton from "../CloseButton/CloseButton";
 import { cn } from "../../utils/cn";
 

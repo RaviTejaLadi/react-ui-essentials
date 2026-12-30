@@ -79,7 +79,7 @@ function clampPercent(value: number): number {
 
 /**
  * Crisp SVG 180° semicircular gauge meter supporting left-to-right or right-to-left fill,
- * semantic macOS color tokens, customizable stroke thickness, and centered or bottom labels.
+ * semantic Windows Fluent 2 color tokens, customizable stroke thickness, and centered or bottom labels.
  *
  * @example
  * ```tsx

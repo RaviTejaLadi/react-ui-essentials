@@ -11,7 +11,7 @@ type BurgerColor =
  */
 const burgerVariants = cva(
   [
-    'inline-flex shrink-0 items-center justify-center rounded-[7px] border border-transparent select-none',
+    'inline-flex shrink-0 items-center justify-center rounded-win-sm border border-transparent select-none',
     'transition-[background-color,border-color,color,transform] duration-150 ease-out',
     'active:scale-[0.96] motion-reduce:transition-none motion-reduce:active:scale-100',
     'focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35',
@@ -88,7 +88,7 @@ interface BurgerProps
 }
 
 /**
- * Accessible animated 3-bar hamburger-to-close toggle button crafted for macOS toolbars and drawers.
+ * Accessible animated 3-bar hamburger-to-close toggle button crafted for Windows Fluent 2 toolbars and drawers.
  *
  * @example
  * ```tsx

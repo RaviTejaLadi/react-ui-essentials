@@ -1,5 +1,5 @@
 import React, { forwardRef, useCallback, useRef, useState } from 'react';
-import { ChevronsLeftRight, ChevronsUpDown } from 'lucide-react';
+import { ChevronsLeftRight, ChevronsUpDown } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 

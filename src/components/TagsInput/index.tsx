@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { X } from 'lucide-react';
+import { X } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { useMergedRef } from '@/hooks/useMergedRef';
@@ -118,7 +118,7 @@ function escapeRegExp(str: string): string {
  * ```tsx
  * <TagsInput
  *   placeholder="Add tag..."
- *   suggestions={['React', 'TypeScript', 'macOS']}
+ *   suggestions={['React', 'TypeScript', 'Windows Fluent 2']}
  *   clearable
  * />
  * ```
@@ -551,7 +551,7 @@ const TagsInput = React.forwardRef<HTMLInputElement, TagsInputProps>(
             id={listboxId}
             role="listbox"
             className={cn(
-              'win-popover-enter absolute left-0 z-50 max-h-60 w-full overflow-y-auto overscroll-contain rounded-[10px] border border-border/80 bg-popover/95 p-1 text-popover-foreground shadow-win-popover backdrop-blur-xl',
+              'win-popover-enter absolute left-0 z-50 max-h-60 w-full overflow-y-auto overscroll-contain rounded-win-md border border-border/80 bg-popover/95 p-1 text-popover-foreground shadow-win-popover backdrop-blur-xl',
               openUpward ? 'bottom-[calc(100%+6px)]' : 'top-[calc(100%+6px)]'
             )}
           >
@@ -573,7 +573,7 @@ const TagsInput = React.forwardRef<HTMLInputElement, TagsInputProps>(
                   }}
                   onClick={() => handleSelectSuggestion(item)}
                   className={cn(
-                    'flex w-full cursor-default items-center rounded-[6px] px-2.5 py-1.5 text-left text-[13px] font-medium transition-colors duration-100',
+                    'flex w-full cursor-default items-center rounded-win-sm px-2.5 py-1.5 text-left text-[13px] font-medium transition-colors duration-100',
                     isActive
                       ? 'bg-primary text-primary-foreground'
                       : 'text-foreground',

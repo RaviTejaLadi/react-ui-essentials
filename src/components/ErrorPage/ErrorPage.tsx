@@ -6,7 +6,7 @@ import {
   ServerCrash,
   ShieldAlert,
   Wrench,
-} from 'lucide-react';
+} from "@/internal/icons";
 import { buttonVariants } from '../Button';
 import { cn } from '@/utils';
 
@@ -106,7 +106,7 @@ export interface ErrorPageProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * macOS-inspired system status / HTTP error page adapting seamlessly to light and dark themes.
+ * Windows Fluent 2-inspired system status / HTTP error page adapting seamlessly to light and dark themes.
  *
  * @example
  * ```tsx

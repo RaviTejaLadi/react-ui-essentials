@@ -1,5 +1,5 @@
 import { forwardRef, useState, type ReactNode } from 'react';
-import { Pipette } from 'lucide-react';
+import { Pipette } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Label } from '@/components/Label';
@@ -125,20 +125,22 @@ const ColorInput = forwardRef<HTMLInputElement, ColorInputProps>(
                 disabled={disabled}
                 aria-label={`Pick color (current ${current})`}
                 className={cn(
-                  'border-input bg-card shadow-win-xs inline-flex shrink-0 cursor-pointer items-center justify-center rounded-[7px] border p-1 transition-[border-color,box-shadow] focus-visible:border-primary focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/25 disabled:cursor-not-allowed disabled:opacity-45',
-                  size === 'sm'
+                  'win-control-surface inline-flex shrink-0 cursor-pointer items-center justify-center rounded-win-sm p-1 transition-[border-color,box-shadow] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-win-focus disabled:cursor-not-allowed disabled:opacity-45',
+                  size === 'xs'
                     ? 'size-7'
-                    : size === 'lg'
-                      ? 'size-9'
-                      : size === 'xl'
+                    : size === 'sm'
+                      ? 'size-8'
+                      : size === 'lg'
                         ? 'size-10'
-                        : 'size-8'
+                        : size === 'xl'
+                          ? 'size-11'
+                          : 'size-9'
                 )}
               >
                 <span
                   aria-hidden="true"
                   style={{ backgroundColor: current }}
-                  className="border-black/15 size-full rounded-[4px] border"
+                  className="border-black/15 size-full rounded-win-sm border"
                 />
               </button>
             </PopoverTarget>
@@ -159,7 +161,7 @@ const ColorInput = forwardRef<HTMLInputElement, ColorInputProps>(
             disabled={disabled}
             invalid={Boolean(invalid || error)}
             value={current}
-            className="font-mono uppercase"
+            className="min-w-0 flex-1 font-mono uppercase"
             onChange={(e) => commit(e.target.value)}
             aria-describedby={describedBy}
             {...rest}
@@ -172,14 +174,16 @@ const ColorInput = forwardRef<HTMLInputElement, ColorInputProps>(
               onClick={handleEyeDropper}
               aria-label="Sample color from screen"
               className={cn(
-                'border-input bg-card text-muted-foreground hover:bg-muted hover:text-foreground shadow-win-xs inline-flex shrink-0 cursor-pointer items-center justify-center rounded-[7px] border transition-[border-color,box-shadow,background-color,color] focus-visible:border-primary focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/25 disabled:cursor-not-allowed disabled:opacity-45',
-                size === 'sm'
+                'win-control-surface text-muted-foreground hover:bg-win-control-hover hover:text-foreground inline-flex shrink-0 cursor-pointer items-center justify-center rounded-win-sm transition-[border-color,box-shadow,background-color,color] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-win-focus disabled:cursor-not-allowed disabled:opacity-45',
+                size === 'xs'
                   ? 'size-7'
-                  : size === 'lg'
-                    ? 'size-9'
-                    : size === 'xl'
+                  : size === 'sm'
+                    ? 'size-8'
+                    : size === 'lg'
                       ? 'size-10'
-                      : 'size-8'
+                      : size === 'xl'
+                        ? 'size-11'
+                        : 'size-9'
               )}
             >
               <Pipette className="size-3.5" aria-hidden="true" />

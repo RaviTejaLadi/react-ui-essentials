@@ -40,7 +40,7 @@ interface MenubarProps extends HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * macOS desktop-style horizontal Menubar with keyboard navigation across top-level menus,
+ * Windows Fluent 2 desktop-style horizontal Menubar with keyboard navigation across top-level menus,
  * hover-switching when active, and outside-click dismissal.
  */
 const Menubar = forwardRef<HTMLDivElement, MenubarProps>(
@@ -82,7 +82,7 @@ const Menubar = forwardRef<HTMLDivElement, MenubarProps>(
         }}
         role="menubar"
         className={cn(
-          'win-ui border-border/80 bg-card/90 shadow-win-xs inline-flex max-w-full flex-wrap items-center gap-0.5 rounded-[9px] border p-1 backdrop-blur-md',
+          'win-ui border-border/80 bg-card/90 shadow-win-xs inline-flex max-w-full flex-wrap items-center gap-0.5 rounded-win-md border p-1 backdrop-blur-md',
           className
         )}
         {...rest}
@@ -120,7 +120,7 @@ const Menubar = forwardRef<HTMLDivElement, MenubarProps>(
                   }
                 }}
                 className={cn(
-                  'cursor-pointer rounded-[6px] px-2.5 py-1 text-[13px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/45',
+                  'cursor-pointer rounded-win-sm px-2.5 py-1 text-[13px] font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/45',
                   open
                     ? 'bg-primary text-primary-foreground'
                     : 'text-foreground hover:bg-muted'
@@ -135,7 +135,7 @@ const Menubar = forwardRef<HTMLDivElement, MenubarProps>(
                   aria-label={
                     typeof menu.label === 'string' ? menu.label : menu.id
                   }
-                  className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+6px)] left-0 z-50 min-w-[13rem] rounded-[10px] border p-1 backdrop-blur-xl"
+                  className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+6px)] left-0 z-50 min-w-[13rem] rounded-win-md border p-1 backdrop-blur-xl"
                 >
                   {menu.items.map((item, itemIdx) =>
                     item.divider ? (
@@ -155,7 +155,7 @@ const Menubar = forwardRef<HTMLDivElement, MenubarProps>(
                           setActiveId(null);
                         }}
                         className={cn(
-                          'flex w-full cursor-pointer items-center gap-2 rounded-[6px] px-2.5 py-1.5 text-left text-[13px] transition-colors focus-visible:outline-none disabled:pointer-events-none disabled:opacity-45',
+                          'flex w-full cursor-pointer items-center gap-2 rounded-win-sm px-2.5 py-1.5 text-left text-[13px] transition-colors focus-visible:outline-none disabled:pointer-events-none disabled:opacity-45',
                           item.danger
                             ? 'text-danger hover:bg-danger/10 focus-visible:bg-danger/15'
                             : 'text-popover-foreground hover:bg-primary hover:text-primary-foreground focus-visible:bg-primary focus-visible:text-primary-foreground'

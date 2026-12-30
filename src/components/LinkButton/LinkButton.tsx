@@ -1,6 +1,6 @@
 import React, { forwardRef } from "react";
 import { type VariantProps } from "class-variance-authority";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "@/internal/icons";
 import { buttonVariants } from "../Button/Button";
 import { cn } from "../../utils/cn";
 

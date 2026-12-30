@@ -1,5 +1,5 @@
 import { forwardRef, useMemo, useRef, useState, type ReactNode } from 'react';
-import { Check, ChevronDown } from 'lucide-react';
+import { Check, ChevronDown } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Label } from '@/components/Label';
@@ -194,7 +194,7 @@ const MultiSelect = forwardRef<HTMLDivElement, MultiSelectProps>(
             id={listId}
             role="listbox"
             aria-multiselectable="true"
-            className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 max-h-56 w-full overflow-y-auto rounded-[10px] border p-1 backdrop-blur-xl"
+            className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 max-h-56 w-full overflow-y-auto rounded-win-md border p-1 backdrop-blur-xl"
           >
             {filtered.length === 0 ? (
               <li className="text-muted-foreground px-2.5 py-2 text-center text-xs">
@@ -218,7 +218,7 @@ const MultiSelect = forwardRef<HTMLDivElement, MultiSelectProps>(
                       if (!opt.disabled && !limitReached) toggle(opt.value);
                     }}
                     className={cn(
-                      'flex cursor-pointer items-center justify-between gap-2 rounded-[6px] px-2.5 py-1.5 text-[13px] transition-colors',
+                      'flex cursor-pointer items-center justify-between gap-2 rounded-win-sm px-2.5 py-1.5 text-[13px] transition-colors',
                       isSelected
                         ? 'bg-primary-soft text-primary-soft-foreground font-medium'
                         : 'text-popover-foreground hover:bg-muted',

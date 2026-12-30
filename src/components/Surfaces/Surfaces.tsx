@@ -1,6 +1,6 @@
 import React from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { Info, CheckCircle2, AlertTriangle, AlertCircle, HelpCircle } from "lucide-react";
+import { Info, CheckCircle2, AlertTriangle, AlertCircle, HelpCircle } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface SectionHeaderProps extends React.HTMLAttributes<HTMLDivElement> {}

@@ -3,7 +3,7 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/utils';
 
 const markVariants = cva(
-  'rounded-[4px] px-1 py-0.5 font-medium text-inherit box-decoration-clone',
+  'rounded-win-sm px-1 py-0.5 font-medium text-inherit box-decoration-clone',
   {
     variants: {
       variant: {

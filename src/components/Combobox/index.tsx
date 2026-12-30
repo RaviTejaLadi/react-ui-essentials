@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Check, Search } from 'lucide-react';
+import { Check, Search } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { useMergedRef } from '@/hooks/useMergedRef';
@@ -148,7 +148,7 @@ type ComboboxSearchProps = React.InputHTMLAttributes<HTMLInputElement>;
 /**
  * Headless-friendly styled primitive suite implementing the WAI-ARIA Combobox pattern
  * (`role="combobox"`, `role="listbox"`, `role="option"`, `aria-activedescendant`) with full
- * Arrow/Home/End/Enter/Escape keyboard navigation and macOS popover styling.
+ * Arrow/Home/End/Enter/Escape keyboard navigation and Windows Fluent 2 popover styling.
  *
  * @example
  * ```tsx
@@ -570,12 +570,9 @@ const ComboboxInput = React.forwardRef<HTMLInputElement, ComboboxInputProps>(
           }
         }}
         className={cn(
-          'h-8 w-full min-w-0 rounded-[7px] border border-input bg-card px-3 text-[13px] text-foreground shadow-win-xs placeholder:text-muted-foreground',
-          'transition-[border-color,background-color,box-shadow] duration-150 ease-out',
-          'hover:border-muted-foreground/45 focus-visible:border-primary focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/25',
+          'win-input-surface h-9 w-full min-w-0 rounded-win-sm px-3 text-sm text-foreground placeholder:text-muted-foreground',
           'disabled:cursor-not-allowed disabled:opacity-45',
-          invalid &&
-            'border-danger focus-visible:border-danger focus-visible:ring-danger/25',
+          invalid && 'border-b-win-danger focus:border-b-win-danger',
           leftElement ? 'pl-8' : '',
           rightElement ? 'pr-8' : '',
           className
@@ -643,7 +640,7 @@ const ComboboxDropdown = React.forwardRef<
     <div
       ref={ref}
       className={cn(
-        'win-popover-enter absolute left-0 z-50 w-full max-w-[calc(100vw-1rem)] overflow-hidden rounded-[10px] border border-border/80 bg-popover/95 p-1 text-popover-foreground shadow-win-popover backdrop-blur-xl',
+        'win-popover-enter absolute left-0 z-50 w-full max-w-[calc(100vw-1rem)] overflow-hidden rounded-win-md border border-border/80 bg-popover/95 p-1 text-popover-foreground shadow-win-popover backdrop-blur-xl',
         openUpward ? 'bottom-[calc(100%+6px)]' : 'top-[calc(100%+6px)]',
         className
       )}
@@ -742,7 +739,7 @@ const ComboboxOption = React.forwardRef<HTMLDivElement, ComboboxOptionProps>(
           }
         }}
         className={cn(
-          'flex w-full cursor-default items-center gap-2 rounded-[6px] px-2 py-1.5 text-left text-[13px] font-medium outline-none transition-colors duration-100',
+          'flex w-full cursor-default items-center gap-2 rounded-win-sm px-2 py-1.5 text-left text-[13px] font-medium outline-none transition-colors duration-100',
           isActive
             ? 'bg-primary text-primary-foreground'
             : 'text-foreground hover:bg-muted/70',

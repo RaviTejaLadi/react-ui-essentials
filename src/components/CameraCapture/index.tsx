@@ -5,7 +5,7 @@ import {
   useState,
   type HTMLAttributes,
 } from 'react';
-import { Camera, RefreshCw, Square, Video } from 'lucide-react';
+import { Camera, RefreshCw, Square, Video } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface CameraCaptureProps extends HTMLAttributes<HTMLDivElement> {
@@ -84,7 +84,7 @@ const CameraCapture = forwardRef<HTMLDivElement, CameraCaptureProps>(
         ref={ref}
         className={cn(
           'win-ui',
-          'border-border/80 bg-card shadow-win-xs overflow-hidden rounded-[12px] border',
+          'border-border/80 bg-card shadow-win-xs overflow-hidden rounded-win-lg border',
           className
         )}
         {...rest}
@@ -118,7 +118,7 @@ const CameraCapture = forwardRef<HTMLDivElement, CameraCaptureProps>(
               <button
                 type="button"
                 onClick={startCamera}
-                className="bg-primary text-primary-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-[7px] px-3 text-xs font-medium hover:opacity-90"
+                className="bg-primary text-primary-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm px-3 text-xs font-medium hover:opacity-90"
               >
                 <Camera className="size-3.5" aria-hidden="true" />
                 {snapshot ? 'Retake' : 'Start Camera'}
@@ -128,7 +128,7 @@ const CameraCapture = forwardRef<HTMLDivElement, CameraCaptureProps>(
                 <button
                   type="button"
                   onClick={takeSnapshot}
-                  className="bg-primary text-primary-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-[7px] px-3 text-xs font-medium hover:opacity-90"
+                  className="bg-primary text-primary-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm px-3 text-xs font-medium hover:opacity-90"
                 >
                   <Camera className="size-3.5" aria-hidden="true" />
                   Capture
@@ -136,7 +136,7 @@ const CameraCapture = forwardRef<HTMLDivElement, CameraCaptureProps>(
                 <button
                   type="button"
                   onClick={stopTracks}
-                  className="border-border bg-card text-foreground hover:bg-muted inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-[7px] border px-3 text-xs font-medium"
+                  className="border-border bg-card text-foreground hover:bg-muted inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm border px-3 text-xs font-medium"
                 >
                   <Square className="size-3" aria-hidden="true" />
                   Stop

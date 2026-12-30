@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { ChevronLeft, ChevronRight, ChevronUp, Search, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, ChevronUp, Search, X } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface SearchBarProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, "onChange"> {

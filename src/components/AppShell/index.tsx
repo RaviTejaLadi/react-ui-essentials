@@ -285,7 +285,7 @@ interface AppShellProps extends HTMLAttributes<HTMLDivElement> {
   padding?: AppShellPadding;
   /** Controls whether sidebars span full height (`'alt'`) or sit between header and footer (`'default'`). @default 'default' */
   layout?: AppShellLayout;
-  /** Renders subtle macOS hairline borders on shell regions. @default true */
+  /** Renders subtle Windows Fluent 2 hairline borders on shell regions. @default true */
   withBorder?: boolean;
   /** Base z-index for fixed/sticky shell chrome. @default 20 */
   zIndex?: number;

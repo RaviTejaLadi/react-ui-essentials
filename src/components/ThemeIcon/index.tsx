@@ -28,9 +28,9 @@ const themeIconVariants = cva(
         xl: 'size-14',
       },
       radius: {
-        sm: 'rounded-[6px]',
-        md: 'rounded-[9px]',
-        lg: 'rounded-[12px]',
+        sm: 'rounded-win-sm',
+        md: 'rounded-win-md',
+        lg: 'rounded-win-lg',
         full: 'rounded-full',
       },
     },

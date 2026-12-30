@@ -7,7 +7,7 @@ import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/utils';
 
 const blockquoteVariants = cva(
-  'relative rounded-r-[10px] border-l-[3px] px-5 py-4 text-[14px] leading-relaxed text-foreground',
+  'relative rounded-r-win-md border-l-[3px] px-5 py-4 text-[14px] leading-relaxed text-foreground',
   {
     variants: {
       variant: {

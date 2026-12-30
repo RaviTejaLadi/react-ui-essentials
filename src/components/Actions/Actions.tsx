@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ChevronDown, Maximize2, Minimize2 } from "lucide-react";
+import { ChevronDown, Maximize2, Minimize2 } from "@/internal/icons";
 import { buttonVariants } from "../Button/Button";
 import { type VariantProps } from "class-variance-authority";
 import { cn } from "../../utils/cn";

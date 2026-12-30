@@ -62,7 +62,7 @@ const Toolbar = forwardRef<HTMLDivElement, ToolbarProps>(
         onKeyDown={handleKeyDown}
         className={cn(
           'win-ui',
-          'border-border/80 bg-card/90 shadow-win-xs inline-flex max-w-full items-center gap-1 rounded-[10px] border p-1 backdrop-blur-md',
+          'border-border/80 bg-card/90 shadow-win-xs inline-flex max-w-full items-center gap-1 rounded-win-md border p-1 backdrop-blur-md',
           orientation === 'vertical' ? 'flex-col' : 'flex-row flex-wrap',
           className
         )}
@@ -79,7 +79,7 @@ const ToolbarGroup = forwardRef<HTMLDivElement, HTMLAttributes<HTMLDivElement>>(
     <div
       ref={ref}
       role="group"
-      className={cn('inline-flex items-center gap-0.5', className)}
+      className={cn('inline-flex flex-wrap items-center max-w-full gap-0.5', className)}
       {...rest}
     />
   )

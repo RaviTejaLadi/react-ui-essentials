@@ -5,7 +5,7 @@ import {
   type InputHTMLAttributes,
   type ReactNode,
 } from 'react';
-import { FileUp, X } from 'lucide-react';
+import { FileUp, X } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { useMergedRef } from '@/hooks/useMergedRef';
@@ -38,13 +38,13 @@ interface FileInputProps extends Omit<
 }
 
 const SIZE_CLASSES: Record<'sm' | 'md' | 'lg', string> = {
-  sm: 'h-7 px-2.5 text-xs',
-  md: 'h-8 px-3 text-[13px]',
-  lg: 'h-9 px-3.5 text-sm',
+  sm: 'h-8 px-2.5 text-[13px]',
+  md: 'h-9 px-3 text-sm',
+  lg: 'h-10 px-3.5 text-sm',
 };
 
 /**
- * Accessible macOS file-picker input wrapping a native `<input type="file">` with
+ * Accessible Windows Fluent 2 file-picker input wrapping a native `<input type="file">` with
  * file name summary, clear action, label, description, and error support.
  */
 const FileInput = forwardRef<HTMLInputElement, FileInputProps>(
@@ -120,9 +120,8 @@ const FileInput = forwardRef<HTMLInputElement, FileInputProps>(
         ) : null}
         <div
           className={cn(
-            'border-input bg-card text-foreground shadow-win-xs relative flex w-full min-w-0 cursor-pointer items-center gap-2 rounded-[7px] border transition-[border-color,box-shadow] focus-within:border-primary focus-within:ring-ring/25 focus-within:ring-[3px]',
-            error &&
-              'border-danger focus-within:border-danger focus-within:ring-danger/25',
+            'win-input-surface text-foreground relative flex w-full min-w-0 cursor-pointer items-center gap-2 rounded-win-sm',
+            error && 'border-b-win-danger focus-within:border-b-win-danger',
             disabled && 'cursor-not-allowed opacity-45',
             SIZE_CLASSES[size],
             className

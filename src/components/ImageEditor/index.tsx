@@ -11,7 +11,7 @@ import {
   FlipVertical2,
   RotateCcw,
   RotateCw,
-} from 'lucide-react';
+} from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Button } from '../Button';
@@ -133,7 +133,7 @@ function renderEditedCanvas(
 }
 
 /**
- * macOS Photos-inspired HTML5 Canvas image editor featuring Brightness, Contrast, Saturation,
+ * Windows Photos-inspired HTML5 Canvas image editor featuring Brightness, Contrast, Saturation,
  * and Blur sliders, Grayscale/Sepia presets, 90° rotation, horizontal/vertical flips, reset,
  * and PNG export emitting both `Blob` and `dataUrl`.
  *

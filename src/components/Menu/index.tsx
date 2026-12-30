@@ -13,7 +13,7 @@ import {
   type ReactElement,
   type ReactNode,
 } from 'react';
-import { ChevronRight } from 'lucide-react';
+import { ChevronRight } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { useMergedRef } from '@/hooks/useMergedRef';
@@ -56,7 +56,7 @@ interface MenuProps {
 }
 
 /**
- * Accessible macOS-styled Menu with keyboard navigation (ArrowUp/Down, Home/End, Escape),
+ * Accessible Windows Fluent 2-styled Menu with keyboard navigation (ArrowUp/Down, Home/End, Escape),
  * labels, dividers, shortcuts, and nested submenus.
  */
 const Menu = ({
@@ -242,7 +242,7 @@ const MenuDropdown = forwardRef<HTMLDivElement, MenuDropdownProps>(
         aria-orientation="vertical"
         onKeyDown={handleKeyDown}
         className={cn(
-          'win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute z-50 min-w-[13rem] rounded-[10px] border p-1 backdrop-blur-xl',
+          'win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute z-50 min-w-[13rem] rounded-win-md border p-1 backdrop-blur-xl',
           MENU_POS_CLASSES[position],
           className
         )}
@@ -318,7 +318,7 @@ const MenuItem = forwardRef<HTMLButtonElement, MenuItemProps>(
           }
         }}
         className={cn(
-          'flex w-full cursor-pointer items-center gap-2 rounded-[6px] px-2.5 py-1.5 text-left text-[13px] transition-colors',
+          'flex w-full cursor-pointer items-center gap-2 rounded-win-sm px-2.5 py-1.5 text-left text-[13px] transition-colors',
           'focus-visible:outline-none disabled:pointer-events-none disabled:opacity-45',
           danger
             ? 'text-danger hover:bg-danger/10 focus-visible:bg-danger/15'
@@ -395,7 +395,7 @@ const MenuSub = ({ label, leftSection, children }: MenuSubProps) => {
             setOpen(false);
           }
         }}
-        className="text-popover-foreground hover:bg-primary hover:text-primary-foreground focus-visible:bg-primary focus-visible:text-primary-foreground flex w-full cursor-pointer items-center gap-2 rounded-[6px] px-2.5 py-1.5 text-left text-[13px] transition-colors focus-visible:outline-none"
+        className="text-popover-foreground hover:bg-primary hover:text-primary-foreground focus-visible:bg-primary focus-visible:text-primary-foreground flex w-full cursor-pointer items-center gap-2 rounded-win-sm px-2.5 py-1.5 text-left text-[13px] transition-colors focus-visible:outline-none"
       >
         {leftSection ? (
           <span className="inline-flex size-4 shrink-0 items-center justify-center [&_svg]:size-3.5">
@@ -411,7 +411,7 @@ const MenuSub = ({ label, leftSection, children }: MenuSubProps) => {
       {open ? (
         <div
           role="menu"
-          className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg mt-1 ml-3 rounded-[10px] border p-1 backdrop-blur-xl sm:absolute sm:top-0 sm:left-[calc(100%+4px)] sm:z-50 sm:mt-0 sm:ml-0 sm:min-w-[11rem] sm:max-w-[calc(100vw-2rem)]"
+          className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg mt-1 ml-3 rounded-win-md border p-1 backdrop-blur-xl sm:absolute sm:top-0 sm:left-[calc(100%+4px)] sm:z-50 sm:mt-0 sm:ml-0 sm:min-w-[11rem] sm:max-w-[calc(100vw-2rem)]"
         >
           {children}
         </div>

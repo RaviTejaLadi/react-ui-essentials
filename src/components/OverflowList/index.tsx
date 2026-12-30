@@ -328,7 +328,7 @@ function OverflowListInner<T>(
 
 /**
  * Responsive horizontal list that collapses overflowing items behind a `+N` badge
- * with an optional macOS popover revealing hidden entries.
+ * with an optional Windows Fluent 2 popover revealing hidden entries.
  *
  * @example
  * ```tsx

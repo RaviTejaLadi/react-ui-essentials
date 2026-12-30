@@ -5,7 +5,7 @@ import {
   useState,
   type HTMLAttributes,
 } from 'react';
-import { MonitorUp, Square } from 'lucide-react';
+import { MonitorUp, Square } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface ScreenCaptureProps extends HTMLAttributes<HTMLDivElement> {
@@ -130,7 +130,7 @@ const ScreenCapture = forwardRef<HTMLDivElement, ScreenCaptureProps>(
         ref={ref}
         className={cn(
           'win-ui',
-          'border-border/80 bg-card shadow-win-xs overflow-hidden rounded-[12px] border',
+          'border-border/80 bg-card shadow-win-xs overflow-hidden rounded-win-lg border',
           className
         )}
         {...rest}
@@ -165,7 +165,7 @@ const ScreenCapture = forwardRef<HTMLDivElement, ScreenCaptureProps>(
             <button
               type="button"
               onClick={startRecording}
-              className="bg-primary text-primary-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-[7px] px-3 text-xs font-medium hover:opacity-90"
+              className="bg-primary text-primary-foreground inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm px-3 text-xs font-medium hover:opacity-90"
             >
               <MonitorUp className="size-3.5" aria-hidden="true" />
               {previewUrl ? 'Record Again' : 'Start Recording'}
@@ -174,7 +174,7 @@ const ScreenCapture = forwardRef<HTMLDivElement, ScreenCaptureProps>(
             <button
               type="button"
               onClick={stopRecording}
-              className="bg-danger text-white inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-[7px] px-3 text-xs font-medium hover:opacity-90"
+              className="bg-danger text-white inline-flex h-7 cursor-pointer items-center gap-1.5 rounded-win-sm px-3 text-xs font-medium hover:opacity-90"
             >
               <Square className="size-3" aria-hidden="true" />
               Stop ({formatDuration(elapsed)})

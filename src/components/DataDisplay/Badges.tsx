@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { X } from "lucide-react";
+import { X } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 const avatarSizes = {

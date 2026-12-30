@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Check, Copy } from "lucide-react";
+import { Check, Copy } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 const ListItem: React.FC<React.LiHTMLAttributes<HTMLLIElement>> = ({

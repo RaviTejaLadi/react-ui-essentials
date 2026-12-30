@@ -21,16 +21,18 @@
 
 ## Installation
 
+Zero icon peer dependencies required — crisp Fluent-style SVG icons are built right in.
+
 ```bash
-npm install react-ui-essentials lucide-react
+npm install react-ui-essentials
 ```
 
 ```bash
-pnpm add react-ui-essentials lucide-react
+pnpm add react-ui-essentials
 ```
 
 ```bash
-yarn add react-ui-essentials lucide-react
+yarn add react-ui-essentials
 ```
 
 ### Peer Dependencies
@@ -39,13 +41,29 @@ yarn add react-ui-essentials lucide-react
 | --- | --- |
 | `react` | `^18.0.0 \|\| ^19.0.0` |
 | `react-dom` | `^18.0.0 \|\| ^19.0.0` |
-| `lucide-react` | `>=0.300.0` |
 
 ---
 
-## Quick Start
+## Quick Start (2 Lines)
 
-### 1. Import the stylesheet & wrap your app in `ThemeProvider`
+All Windows 11 / Fluent 2 design tokens automatically follow OS light and dark modes with zero provider required:
+
+```tsx
+import "react-ui-essentials/style.css";
+import { Button, Card } from "react-ui-essentials";
+
+export function App() {
+  return (
+    <Card className="p-5">
+      <Button variant="primary">Hello Fluent 2</Button>
+    </Card>
+  );
+}
+```
+
+### Optional: Manual Light / Dark / System Toggle
+
+Wrap your root in `ThemeProvider` only if you want runtime theme switching:
 
 ```tsx
 import React from "react";

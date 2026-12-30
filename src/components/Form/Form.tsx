@@ -1,5 +1,5 @@
 import React, { forwardRef } from "react";
-import { Check } from "lucide-react";
+import { Check } from "@/internal/icons";
 import { buttonVariants } from "../Button/Button";
 import { cn } from "../../utils/cn";
 
@@ -179,7 +179,7 @@ export const Checkbox = forwardRef<HTMLInputElement, CheckboxProps>(
           className="peer sr-only"
           {...rest}
         />
-        <span className="flex h-[18px] w-[18px] items-center justify-center rounded-[4px] border border-win-stroke-strong bg-win-control-input transition-colors peer-checked:border-win-accent peer-checked:bg-win-accent peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-win-focus hover:bg-win-subtle-hover" />
+        <span className="flex h-[18px] w-[18px] items-center justify-center rounded-win-sm border border-win-stroke-strong bg-win-control-input transition-colors peer-checked:border-win-accent peer-checked:bg-win-accent peer-focus-visible:outline peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-win-focus hover:bg-win-subtle-hover" />
         <Check
           className="pointer-events-none absolute h-3 w-3 stroke-[3] text-win-accent-text opacity-0 transition-opacity peer-checked:opacity-100"
           aria-hidden="true"

@@ -165,7 +165,7 @@ const PinInput = forwardRef<HTMLInputElement, PinInputProps>(
                 key={index}
                 aria-hidden="true"
                 className={cn(
-                  'bg-card shadow-win-xs inline-flex items-center justify-center rounded-[8px] border font-mono font-semibold tabular-nums transition-all duration-150',
+                  'bg-card shadow-win-xs inline-flex items-center justify-center rounded-win-md border font-mono font-semibold tabular-nums transition-all duration-150',
                   SLOT_SIZE[size],
                   error
                     ? 'border-danger text-danger'

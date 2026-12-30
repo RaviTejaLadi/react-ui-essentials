@@ -6,7 +6,7 @@ import {
   type DragEvent,
   type HTMLAttributes,
 } from 'react';
-import { File as FileIcon, Trash2, UploadCloud } from 'lucide-react';
+import { File as FileIcon, Trash2, UploadCloud } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface UploadPreviewItem {
@@ -141,7 +141,7 @@ const UploadPreview = forwardRef<HTMLDivElement, UploadPreviewProps>(
           onDragLeave={() => setDragging(false)}
           onDrop={handleDrop}
           className={cn(
-            'flex cursor-pointer flex-col items-center justify-center rounded-[12px] border border-dashed px-6 py-8 text-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/45',
+            'flex cursor-pointer flex-col items-center justify-center rounded-win-lg border border-dashed px-6 py-8 text-center transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/45',
             dragging
               ? 'border-primary bg-primary-soft/50'
               : 'border-border bg-muted/25 hover:bg-muted/45',
@@ -179,9 +179,9 @@ const UploadPreview = forwardRef<HTMLDivElement, UploadPreviewProps>(
               return (
                 <li
                   key={item.id}
-                  className="border-border/80 bg-card shadow-win-xs flex items-center gap-3 rounded-[10px] border p-2.5"
+                  className="border-border/80 bg-card shadow-win-xs flex items-center gap-3 rounded-win-md border p-2.5"
                 >
-                  <div className="bg-muted flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-[7px]">
+                  <div className="bg-muted flex size-11 shrink-0 items-center justify-center overflow-hidden rounded-win-sm">
                     {item.url ? (
                       <img
                         src={item.url}

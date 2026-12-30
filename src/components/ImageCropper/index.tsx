@@ -5,7 +5,7 @@ import React, {
   useRef,
   useState,
 } from 'react';
-import { Check, RotateCcw, RotateCw } from 'lucide-react';
+import { Check, RotateCcw, RotateCw } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 import { useStableId } from '@/hooks/useStableId';

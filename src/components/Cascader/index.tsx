@@ -1,5 +1,5 @@
 import { forwardRef, useEffect, useRef, useState, type ReactNode } from 'react';
-import { ChevronDown, ChevronRight } from 'lucide-react';
+import { ChevronDown, ChevronRight } from "@/internal/icons";
 import { cn } from '@/utils';
 import { useStableId } from '@/hooks/useStableId';
 import { Label } from '@/components/Label';
@@ -139,8 +139,8 @@ const Cascader = forwardRef<HTMLDivElement, CascaderProps>(
             setOpen((prev) => !prev);
           }}
           className={cn(
-            'border-input bg-card text-foreground shadow-win-xs flex h-8 w-full cursor-pointer items-center justify-between gap-2 rounded-[7px] border px-3 text-left text-[13px] transition-colors focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/25 disabled:cursor-not-allowed disabled:opacity-45',
-            error && 'border-danger'
+            'win-input-surface text-foreground flex h-9 w-full cursor-pointer items-center justify-between gap-2 rounded-win-sm px-3 text-left text-sm disabled:cursor-not-allowed disabled:opacity-45',
+            error && 'border-b-win-danger'
           )}
         >
           <span
@@ -158,7 +158,7 @@ const Cascader = forwardRef<HTMLDivElement, CascaderProps>(
         </button>
 
         {open ? (
-          <div className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 flex max-w-[calc(100vw-2rem)] overflow-x-auto rounded-[10px] border backdrop-blur-xl">
+          <div className="win-popover-enter border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg absolute top-[calc(100%+4px)] left-0 z-50 flex max-w-[calc(100vw-2rem)] overflow-x-auto rounded-win-md border backdrop-blur-xl">
             {columns.map((col, levelIdx) => (
               <ul
                 key={levelIdx}
@@ -186,7 +186,7 @@ const Cascader = forwardRef<HTMLDivElement, CascaderProps>(
                           }
                         }}
                         className={cn(
-                          'flex w-full cursor-pointer items-center justify-between gap-2 rounded-[6px] px-2.5 py-1.5 text-left text-[13px] transition-colors disabled:opacity-45',
+                          'flex w-full cursor-pointer items-center justify-between gap-2 rounded-win-sm px-2.5 py-1.5 text-left text-[13px] transition-colors disabled:opacity-45',
                           isActive
                             ? 'bg-primary-soft text-primary-soft-foreground font-medium'
                             : 'text-popover-foreground hover:bg-muted'

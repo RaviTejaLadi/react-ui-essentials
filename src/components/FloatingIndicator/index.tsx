@@ -63,7 +63,7 @@ const FloatingIndicator = forwardRef<HTMLDivElement, FloatingIndicatorProps>(
         }}
         className={cn(
           'win-ui',
-          'bg-card border-border/70 shadow-win-xs pointer-events-none absolute left-0 top-0 rounded-[7px] border transition-[transform,width,height] duration-200 ease-out motion-reduce:transition-none',
+          'bg-card border-border/70 shadow-win-xs pointer-events-none absolute left-0 top-0 rounded-win-sm border transition-[transform,width,height] duration-200 ease-out motion-reduce:transition-none',
           className
         )}
         {...rest}

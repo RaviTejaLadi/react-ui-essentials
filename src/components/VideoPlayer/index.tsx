@@ -20,7 +20,7 @@ import {
   Volume1,
   Volume2,
   VolumeX,
-} from 'lucide-react';
+} from "@/internal/icons";
 import { cn } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 import { useStableId } from '@/hooks/useStableId';
@@ -102,7 +102,7 @@ function getBufferedFraction(video: HTMLVideoElement | null): number {
 }
 
 /**
- * macOS-styled HTML5 video player with custom glass controls, buffered seek bar,
+ * Windows Fluent 2-styled HTML5 video player with custom glass controls, buffered seek bar,
  * `tabular-nums` timestamps, volume slider, playback speed menu, captions toggle,
  * Picture-in-Picture, fullscreen, and keyboard shortcuts (`Space`, `←`, `→`, `M`, `F`).
  */

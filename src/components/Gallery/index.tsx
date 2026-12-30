@@ -44,7 +44,7 @@ interface GalleryProps
 }
 
 /**
- * Responsive macOS Photos-inspired media gallery supporting grid, masonry, carousel, asymmetric,
+ * Responsive Windows Photos-inspired media gallery supporting grid, masonry, carousel, asymmetric,
  * and compact layouts from mobile (`320px`) through desktop.
  *
  * @example

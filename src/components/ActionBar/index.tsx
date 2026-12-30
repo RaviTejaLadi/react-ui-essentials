@@ -48,7 +48,7 @@ const positionClasses: Record<
 };
 
 /**
- * Floating macOS bottom selection toolbar with roving keyboard navigation (`role="toolbar"`).
+ * Floating Windows Fluent 2 bottom selection toolbar with roving keyboard navigation (`role="toolbar"`).
  *
  * @remarks
  * Supports `ArrowLeft` / `ArrowRight` / `Home` / `End` focus movement across enabled
@@ -164,7 +164,7 @@ const ActionBar = React.forwardRef<HTMLDivElement, ActionBarProps>(
         aria-label={ariaLabel}
         onKeyDown={handleToolbarKeyDown}
         className={cn(
-          'win-ui win-popover-enter flex max-w-[calc(100vw-1.5rem)] flex-wrap items-center gap-2 rounded-[14px] border border-border/80 bg-popover/95 px-3 py-2 text-popover-foreground shadow-win-lg backdrop-blur-xl',
+          'win-ui win-popover-enter flex max-w-[calc(100vw-1.5rem)] flex-wrap items-center gap-2 rounded-win-lg border border-border/80 bg-popover/95 px-3 py-2 text-popover-foreground shadow-win-lg backdrop-blur-xl',
           fixed ? 'fixed' : 'absolute',
           positionClasses[position],
           className

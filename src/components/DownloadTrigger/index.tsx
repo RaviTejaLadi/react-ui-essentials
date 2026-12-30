@@ -4,7 +4,7 @@ import {
   type MouseEvent,
   type ReactNode,
 } from 'react';
-import { Download } from 'lucide-react';
+import { Download } from "@/internal/icons";
 import { cn } from '@/utils';
 
 type DownloadData =
@@ -82,7 +82,7 @@ const DownloadTrigger = forwardRef<HTMLButtonElement, DownloadTriggerProps>(
         }}
         className={cn(
           'win-ui',
-          'border-input bg-card text-foreground shadow-win-xs inline-flex h-8 items-center gap-1.5 rounded-[7px] border px-3 text-[13px] font-medium transition-colors hover:bg-muted/80 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35 disabled:pointer-events-none disabled:opacity-45',
+          'border-input bg-card text-foreground shadow-win-xs inline-flex h-8 items-center gap-1.5 rounded-win-sm border px-3 text-[13px] font-medium transition-colors hover:bg-muted/80 focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35 disabled:pointer-events-none disabled:opacity-45',
           className
         )}
         {...rest}

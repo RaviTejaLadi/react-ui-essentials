@@ -43,7 +43,7 @@ const SEG_SIZE: Record<'xs' | 'sm' | 'md' | 'lg', string> = {
 };
 
 /**
- * macOS-inspired SegmentedControl implementing the accessible `radiogroup` pattern
+ * Windows Fluent 2-inspired SegmentedControl implementing the accessible `radiogroup` pattern
  * with roving tabindex and Arrow/Home/End keyboard navigation.
  */
 const SegmentedControl = forwardRef<HTMLDivElement, SegmentedControlProps>(
@@ -99,7 +99,7 @@ const SegmentedControl = forwardRef<HTMLDivElement, SegmentedControlProps>(
         aria-orientation={orientation}
         aria-disabled={disabled || undefined}
         className={cn(
-          'win-ui win-ui-no-scrollbar bg-muted/85 border-border/60 inline-flex max-w-full overflow-x-auto rounded-[9px] border p-0.5 select-none',
+          'win-ui win-ui-no-scrollbar bg-muted/85 border-border/60 inline-flex max-w-full overflow-x-auto win-ui-no-scrollbar max-w-full overflow-x-auto rounded-win-md border p-0.5 select-none',
           orientation === 'vertical' ? 'flex-col' : 'flex-row',
           fullWidth && 'w-full',
           disabled && 'opacity-50',
@@ -147,7 +147,7 @@ const SegmentedControl = forwardRef<HTMLDivElement, SegmentedControlProps>(
                 }
               }}
               className={cn(
-                'relative cursor-pointer rounded-[7px] font-medium whitespace-nowrap transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/45 disabled:cursor-not-allowed disabled:opacity-45',
+                'relative cursor-pointer rounded-win-sm font-medium whitespace-nowrap transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring/45 disabled:cursor-not-allowed disabled:opacity-45',
                 SEG_SIZE[size],
                 fullWidth && 'flex-1 text-center',
                 active

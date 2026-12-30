@@ -240,7 +240,7 @@ const QRCode = forwardRef<SVGSVGElement, QRCodeProps>(
         shapeRendering="crispEdges"
         className={cn(
           'win-ui',
-          'border-border/70 inline-block rounded-[10px] border shadow-win-xs',
+          'border-border/70 inline-block rounded-win-md border shadow-win-xs',
           className
         )}
         {...rest}

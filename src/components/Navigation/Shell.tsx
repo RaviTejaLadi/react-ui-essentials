@@ -1,5 +1,5 @@
 import React from "react";
-import { PanelLeftClose, PanelLeftOpen } from "lucide-react";
+import { PanelLeftClose, PanelLeftOpen } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 export interface NavbarProps extends React.HTMLAttributes<HTMLElement> {}

@@ -89,7 +89,7 @@ function toCssLength(value: number | string | undefined): string | undefined {
 }
 
 /**
- * Floating macOS corner or centered dialog panel supporting both non-blocking
+ * Floating Windows Fluent 2 corner or centered dialog panel supporting both non-blocking
  * utility panels and modal overlays.
  *
  * @example
@@ -205,7 +205,7 @@ const Dialog = React.forwardRef<HTMLDivElement, DialogProps>(
         aria-label={title === undefined ? (ariaLabel ?? 'Dialog') : undefined}
         tabIndex={-1}
         className={cn(
-          'win-ui win-popover-enter fixed flex flex-col gap-3 rounded-[14px] border border-border/80 bg-popover/95 p-4 text-popover-foreground shadow-win-lg outline-none backdrop-blur-xl',
+          'win-ui win-popover-enter fixed flex flex-col gap-3 rounded-win-lg border border-border/80 bg-popover/95 p-4 text-popover-foreground shadow-win-lg outline-none backdrop-blur-xl',
           sizeClass[size],
           isPreset ? presetPositionClass[position] : undefined,
           className

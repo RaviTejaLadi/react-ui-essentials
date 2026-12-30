@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown } from "@/internal/icons";
 import { buttonVariants } from "../Button/Button";
 import { cn } from "../../utils/cn";
 
@@ -104,7 +104,7 @@ export const Dropdown: React.FC<DropdownProps> = ({
           role="menu"
           onKeyDown={onMenuKeyDown}
           className={cn(
-            "win-acrylic animate-win-fade-in absolute top-full z-50 mt-1.5 min-w-[200px] rounded-win-md border border-win-stroke p-1 shadow-win-flyout",
+            "win-acrylic animate-win-fade-in absolute top-full z-50 mt-1.5 min-w-[180px] max-w-[calc(100vw-2rem)] rounded-win-md border border-win-stroke p-1 shadow-win-flyout",
             align === "right" ? "right-0" : "left-0"
           )}
         >

@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { X } from 'lucide-react';
+import { X } from "@/internal/icons";
 import { cva, type VariantProps } from 'class-variance-authority';
 import { cn } from '@/utils';
 
@@ -128,7 +128,7 @@ interface PillGroupProps extends React.HTMLAttributes<HTMLDivElement> {
 }
 
 /**
- * A compact macOS-inspired rounded chip with optional remove button and semantic contrast variants.
+ * A compact Windows Fluent 2-inspired rounded chip with optional remove button and semantic contrast variants.
  *
  * @example
  * ```tsx

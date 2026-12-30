@@ -10,7 +10,7 @@ import {
   type MouseEvent,
   type ReactNode,
 } from 'react';
-import { ChevronRight, FileText, Folder, FolderOpen } from 'lucide-react';
+import { ChevronRight, FileText, Folder, FolderOpen } from "@/internal/icons";
 import { cn } from '@/utils';
 
 type TreeSize = 'sm' | 'md' | 'lg';
@@ -61,7 +61,7 @@ interface TreeProps extends Omit<HTMLAttributes<HTMLUListElement>, 'onSelect'> {
   /** Called with the updated checked leaf/node values array. */
   onCheckedChange?: (values: string[]) => void;
   /**
-   * Displays macOS-style folder and file icons when a node does not specify `icon`.
+   * Displays Windows Fluent 2-style folder and file icons when a node does not specify `icon`.
    * @default true
    */
   showIcons?: boolean;
@@ -186,7 +186,7 @@ function TreeCheckbox({
 /**
  * Accessible recursive tree view implementing the WAI-ARIA TreeView keyboard model
  * (`ArrowUp`, `ArrowDown`, `ArrowLeft`, `ArrowRight`, `Home`, `End`, `Enter`, `Space`)
- * with roving `tabIndex`, macOS Finder-style folder icons, and optional cascading checkboxes.
+ * with roving `tabIndex`, Windows Fluent 2 Finder-style folder icons, and optional cascading checkboxes.
  *
  * @example
  * ```tsx
@@ -511,7 +511,7 @@ const Tree = forwardRef<HTMLUListElement, TreeProps>(
               setFocusedValue(node.value);
             }}
             onKeyDown={(event) => handleItemKeyDown(meta, event)}
-            className="list-none rounded-[7px] focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35"
+            className="list-none rounded-win-sm focus-visible:outline-none focus-visible:ring-[3px] focus-visible:ring-ring/35"
           >
             <div
               onClick={() => {
@@ -524,7 +524,7 @@ const Tree = forwardRef<HTMLUListElement, TreeProps>(
               }}
               style={{ paddingLeft: `${paddingLeft}px` }}
               className={cn(
-                'flex items-center gap-2 rounded-[7px] font-medium tracking-[-0.01em] select-none',
+                'flex items-center gap-2 rounded-win-sm font-medium tracking-[-0.01em] select-none',
                 'transition-colors duration-150 ease-out motion-reduce:transition-none',
                 SIZE_CLASSES[size],
                 isSelected

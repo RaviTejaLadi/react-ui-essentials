@@ -1,5 +1,5 @@
 import { forwardRef, useState, type HTMLAttributes } from 'react';
-import { Star } from 'lucide-react';
+import { Star } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface RatingProps extends Omit<HTMLAttributes<HTMLDivElement>, 'onChange'> {

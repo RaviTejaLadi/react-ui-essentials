@@ -1,5 +1,5 @@
 import React, { forwardRef, type ReactNode } from 'react';
-import { Check } from 'lucide-react';
+import { Check } from "@/internal/icons";
 import { cn } from '@/utils';
 
 /**
@@ -149,7 +149,7 @@ const StepperCodeBlock = forwardRef<HTMLPreElement, StepperCodeBlockProps>(
     <pre
       ref={ref}
       className={cn(
-        'max-w-full overflow-x-auto rounded-[9px] border border-border/80 bg-muted/55 p-3 font-mono text-[11px] text-foreground [-webkit-overflow-scrolling:touch] sm:p-3.5 sm:text-xs',
+        'max-w-full overflow-x-auto rounded-win-md border border-border/80 bg-muted/55 p-3 font-mono text-[11px] text-foreground [-webkit-overflow-scrolling:touch] sm:p-3.5 sm:text-xs',
         className
       )}
       {...props}
@@ -177,7 +177,7 @@ type StepperComponentType = React.ForwardRefExoticComponent<
 };
 
 /**
- * macOS Setup Assistant inspired vertical stepper with status indicators, descriptions, and code blocks.
+ * Windows Setup Assistant-inspired vertical stepper with status indicators, descriptions, and code blocks.
  *
  * @example
  * ```tsx

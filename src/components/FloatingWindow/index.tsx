@@ -6,7 +6,7 @@ import {
   type PointerEvent,
   type ReactNode,
 } from 'react';
-import { Minus, X } from 'lucide-react';
+import { Minus, X } from "@/internal/icons";
 import { cn } from '@/utils';
 
 interface FloatingWindowProps extends Omit<
@@ -102,7 +102,7 @@ const FloatingWindow = forwardRef<HTMLDivElement, FloatingWindowProps>(
         className={cn(
           'win-ui',
           fixed ? 'fixed z-50' : 'absolute z-20',
-          'border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg overflow-hidden rounded-[12px] border backdrop-blur-xl',
+          'border-border/90 bg-popover/95 text-popover-foreground shadow-win-lg overflow-hidden rounded-win-lg border backdrop-blur-xl',
           className
         )}
         {...rest}
@@ -115,7 +115,7 @@ const FloatingWindow = forwardRef<HTMLDivElement, FloatingWindowProps>(
           className="border-border/75 bg-muted/45 flex cursor-grab items-center justify-between gap-2 border-b px-3 py-2 active:cursor-grabbing select-none"
         >
           <div className="flex min-w-0 items-center gap-2">
-            <span className="size-3 rounded-[2px] bg-win-accent" aria-hidden="true" />
+            <span className="size-3 rounded-win-xs bg-win-accent" aria-hidden="true" />
             <span className="text-foreground truncate text-xs font-semibold">
               {title}
             </span>

@@ -106,7 +106,7 @@ interface LoaderProps
 }
 
 /**
- * Multi-variant macOS activity loader supporting radial `spinner`, bouncing `dots`,
+ * Multi-variant Windows Fluent 2 activity loader supporting radial `spinner`, bouncing `dots`,
  * and pulsing `bars` with semantic color tokens and reduced-motion safeguards.
  *
  * @example

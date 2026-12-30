@@ -1,6 +1,6 @@
 import React, { forwardRef, useState } from "react";
 import { cva, type VariantProps } from "class-variance-authority";
-import { Check, Copy } from "lucide-react";
+import { Check, Copy } from "@/internal/icons";
 import { cn } from "../../utils/cn";
 
 const codeVariants = cva(

@@ -20,7 +20,7 @@ import {
   Volume1,
   Volume2,
   VolumeX,
-} from 'lucide-react';
+} from "@/internal/icons";
 import { cn } from '@/utils';
 import { useMergedRef } from '@/hooks/useMergedRef';
 import { useStableId } from '@/hooks/useStableId';
@@ -36,7 +36,7 @@ interface AudioPlayerProps extends Omit<
   title?: string;
   /** Artist or creator name displayed beneath the title. */
   artist?: string;
-  /** Optional album art image URL. Falls back to a sleek macOS music glyph. */
+  /** Optional album art image URL. Falls back to a sleek Windows Fluent 2 music glyph. */
   artwork?: string;
   /** Playback rate menu options. @default [0.5, 0.75, 1, 1.25, 1.5, 2] */
   playbackRates?: number[];
@@ -75,7 +75,7 @@ function formatTime(seconds: number): string {
 }
 
 /**
- * Sleek macOS audio player card with artwork fallback, play/pause, skip ±10s,
+ * Sleek Windows Fluent 2 audio player card with artwork fallback, play/pause, skip ±10s,
  * seek bar, `tabular-nums` timestamps, volume & mute, speed selector, and download option.
  */
 const AudioPlayer = forwardRef<HTMLAudioElement, AudioPlayerProps>(
