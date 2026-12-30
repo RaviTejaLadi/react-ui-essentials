@@ -1,7 +1,0 @@
-.content_container{
-  width: calc(100% - 16%);
-  left: 16%;
-  position: absolute;
-  height: calc(100vh - 41px);
-  overflow: auto;
-}

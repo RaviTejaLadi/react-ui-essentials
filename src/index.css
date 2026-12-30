@@ -1,0 +1,271 @@
+@import "./styles/tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: var(--win-font-sans);
+    background-color: var(--win-bg-canvas);
+    color: var(--win-text-primary);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background: var(--win-bg-mica);
+    background-attachment: fixed;
+    color: var(--win-text-primary);
+    min-height: 100vh;
+  }
+
+  code,
+  kbd,
+  pre,
+  samp {
+    font-family: var(--win-font-mono);
+  }
+}
+
+@layer components {
+  .win-control-surface {
+    background-color: var(--win-control-default);
+    border-width: 1px;
+    border-style: solid;
+    border-top-color: var(--win-stroke-control-top);
+    border-right-color: var(--win-stroke-control);
+    border-left-color: var(--win-stroke-control);
+    border-bottom-color: var(--win-stroke-control-bottom);
+    box-shadow: var(--win-shadow-control);
+  }
+
+  .win-input-surface {
+    background-color: var(--win-control-input);
+    border-width: 1px;
+    border-style: solid;
+    border-top-color: var(--win-stroke-control);
+    border-right-color: var(--win-stroke-control);
+    border-left-color: var(--win-stroke-control);
+    border-bottom-color: var(--win-stroke-strong);
+    transition: border-color 150ms cubic-bezier(0, 0, 0, 1),
+      background-color 150ms cubic-bezier(0, 0, 0, 1),
+      box-shadow 150ms cubic-bezier(0, 0, 0, 1);
+  }
+
+  .win-input-surface:focus,
+  .win-input-surface:focus-within {
+    border-bottom-color: var(--win-accent);
+    box-shadow: inset 0 -1px 0 0 var(--win-accent);
+    outline: none;
+  }
+
+  .win-acrylic {
+    background-color: var(--win-bg-acrylic);
+    backdrop-filter: blur(24px) saturate(160%);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+  }
+
+  .win-card-surface {
+    background-color: var(--win-bg-layer);
+    border: 1px solid var(--win-stroke-default);
+    box-shadow: var(--win-shadow-card);
+  }
+
+  .win-focus-ring {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-win-focus;
+  }
+}
+
+/* Native <dialog> modal scroll containment & backdrop */
+dialog.win-dialog:modal,
+dialog.win-ui-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.win-ui-dialog {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  max-width: none;
+  max-height: none;
+  overflow: visible;
+}
+
+dialog.win-dialog::backdrop,
+dialog.win-ui-dialog::backdrop {
+  background-color: var(--win-backdrop);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Native <details> accordion styling */
+details.win-accordion-item > summary { list-style: none; }
+details.win-accordion-item > summary::-webkit-details-marker { display: none; }
+details.win-accordion-item::details-content {
+  interpolate-size: allow-keywords;
+  overflow: clip;
+  contain: layout;
+}
+details.win-accordion-item:not([open])::details-content { block-size: 0; }
+@media (prefers-reduced-motion: no-preference) {
+  details.win-accordion-item::details-content {
+    transition: block-size 220ms cubic-bezier(0, 0, 0, 1),
+      content-visibility 220ms cubic-bezier(0, 0, 0, 1) allow-discrete;
+  }
+  details.win-accordion-item > summary .win-accordion-chevron {
+    transition: transform 180ms cubic-bezier(0, 0, 0, 1);
+  }
+}
+details.win-accordion-item[open] > summary .win-accordion-chevron {
+  transform: rotate(180deg);
+}
+
+/* Windows-themed utilities for ported components */
+.win-ui-sr-only:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.win-ui-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 220ms cubic-bezier(0, 0, 0, 1);
+}
+.win-ui-collapse[data-open='true'] { grid-template-rows: 1fr; }
+.win-ui-collapse-inner { overflow: hidden; min-height: 0; }
+
+.win-ui-radio {
+  --win-radio-size: 1.05rem;
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-grid;
+  flex-shrink: 0;
+  place-content: center;
+  inline-size: var(--win-radio-size);
+  block-size: var(--win-radio-size);
+  border: 1px solid var(--win-stroke-strong);
+  border-radius: 9999px;
+  background-color: var(--win-control-input);
+  cursor: pointer;
+  transition: all 140ms cubic-bezier(0, 0, 0, 1);
+}
+.win-ui-radio:checked {
+  border-width: 5px;
+  border-color: var(--win-accent);
+  background-color: var(--win-accent-text);
+}
+.win-ui-radio:focus-visible {
+  outline: 2px solid var(--win-focus-outer);
+  outline-offset: 2px;
+}
+.win-ui-radio:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.win-ui-slider {
+  --slider-track-size: 0.25rem;
+  --slider-thumb-size: 1.1rem;
+  --slider-track-color: var(--win-stroke-strong);
+  --slider-fill-color: var(--win-accent);
+  --attr-min: 0;
+  --attr-max: 100;
+  --control-value: 50;
+  --slider-progress: calc((var(--control-value) - var(--attr-min)) / max(1, (var(--attr-max) - var(--attr-min))) * 100%);
+  appearance: none;
+  -webkit-appearance: none;
+  inline-size: 100%;
+  block-size: 2rem;
+  background: transparent;
+  cursor: pointer;
+}
+.win-ui-slider::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border-radius: 9999px;
+  background: linear-gradient(to right, var(--slider-fill-color) var(--slider-progress), var(--slider-track-color) var(--slider-progress));
+}
+.win-ui-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2);
+  border-radius: 9999px;
+  background: var(--slider-fill-color);
+  border: 3px solid var(--win-bg-solid);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.28);
+}
+.win-ui-slider::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border-radius: 9999px;
+  background: var(--slider-track-color);
+}
+.win-ui-slider::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: 9999px;
+  background: var(--slider-fill-color);
+}
+.win-ui-slider::-moz-range-thumb {
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border-radius: 9999px;
+  background: var(--slider-fill-color);
+  border: 3px solid var(--win-bg-solid);
+}
+.win-ui-slider[data-bare-track='true']::-webkit-slider-runnable-track { background: transparent !important; }
+.win-ui-slider[data-bare-track='true']::-moz-range-track,
+.win-ui-slider[data-bare-track='true']::-moz-range-progress { background: transparent !important; }
+.win-ui-slider:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.win-ui-select { appearance: none; -webkit-appearance: none; background-image: none; }
+.win-ui-inline-input,
+.win-ui-inline-input:focus,
+.win-ui-inline-input:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  background: transparent;
+}
+.win-ui-field-control:user-invalid { border-color: var(--win-danger); }
+.win-ui-no-scrollbar { scrollbar-width: none; -ms-overflow-style: none; }
+.win-ui-no-scrollbar::-webkit-scrollbar { display: none; }
+
+@keyframes win-marquee-x { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes win-marquee-y { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+.win-ui-marquee-track { display: flex; width: max-content; animation: win-marquee-x var(--win-marquee-duration, 24s) linear infinite; }
+.win-ui-marquee-track[data-direction='right'] { animation-direction: reverse; }
+.win-ui-marquee-track[data-orientation='vertical'] { flex-direction: column; width: 100%; animation-name: win-marquee-y; }
+.win-ui-marquee:hover .win-ui-marquee-track[data-pause-on-hover='true'],
+.win-ui-marquee-track[data-paused='true'] { animation-play-state: paused; }
+
+@keyframes win-popover-in { from { opacity: 0; scale: 0.96; } to { opacity: 1; scale: 1; } }
+.win-popover-enter { animation: win-popover-in 140ms cubic-bezier(0, 0, 0, 1) both; }
+@keyframes win-spinner-fade { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+@keyframes win-tick-fade { 0% { opacity: 1; } 100% { opacity: 0.16; } }
+@keyframes win-skeleton-shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+.win-skeleton {
+  background: linear-gradient(90deg, var(--win-stroke-default) 25%, var(--win-subtle-hover) 50%, var(--win-stroke-default) 75%);
+  background-size: 200% 100%;
+  animation: win-skeleton-shimmer 1.6s linear infinite;
+}
+
+@supports not (scrollbar-color: auto) {
+  * { scrollbar-width: auto; }
+  *::-webkit-scrollbar { width: 8px; height: 8px; }
+  *::-webkit-scrollbar-track { background: transparent; }
+  *::-webkit-scrollbar-thumb { background: var(--win-scrollbar-thumb); border-radius: 999px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
